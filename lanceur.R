@@ -2,7 +2,7 @@
 dossier_r <- "R"
 annee_debut <- 2026
 annee_fin <- 2026
-mois_extrapolation_dernière_année <- 6
+mois_extrapolation_dernière_année <- 7
 
 (
   tibble(mois_extrapolation_dernière_année = mois_extrapolation_dernière_année)

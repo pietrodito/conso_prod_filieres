@@ -1,12 +1,15 @@
 library(zip)
 
 
-# effacer les données dans le répertoire data du rapport
-(
-  "Rapport PowerBI/data"
-  %>% list.files(full.names = T)
-  %>% file.remove()
-)
+efface_données_rapport <- function() {
+  (
+    "Rapport PowerBI/data"
+    %>% list.files(full.names = T)
+    %>% file.remove()
+  )
+}
+
+efface_données_rapport()
 
 file.copy("out/mois_extrapolation_dernière_année.xlsx",
           "Rapport PowerBI/data/")
@@ -25,6 +28,14 @@ motif_exclusion <-
 
 (fichiers_filtres <- tous_fichiers[!grepl(motif_exclusion, tous_fichiers)])
 
-
+stop("Vous devez mettre à jour le Rapport !")
 
 zip::zip(zipfile = "../CONSO_PROD_FILIÈRES.zip", files = fichiers_filtres)
+
+
+efface_données_rapport()
+(
+  "out/"
+    %>% list.files(full.names = T)
+    %>% file.copy(to = "Rapport PowerBI/data/", overwrite = T)
+)
