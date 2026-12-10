@@ -1,0 +1,1108 @@
+Année,finess,ght_finess,ght_codegeo,age,PIE,type_hospitalisation,lib_cas,lib_gp,filière,n
+2025,590782165,5904,5904,Adulte,NON PIE,HC,Médecine,Douleur et soins palliatifs,Non spécifique,5987
+2025,600018196,6003,0202,Gériatrie,PIE,HDJ,Peu Invasif,Endoscopies digestives et biliaires avec ou sans anesthésie,Infectiologie,4751
+2025,590780284,5905,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie Ophtalmologique et greffe de cornée,Neuro. Chronique,2304
+2025,590781605,5901,6001,Néonat.,PIE,HC,Séances,"Affections et traumatismes de la peau, gelures",Non spécifique,1286
+2025,590783239,5902,6201,Adulte,NON PIE,HDJ,Nouveau-nés,Chimiothérapie pour aff. Non tumorale,Infectiologie,7663
+2025,590797353,5905,6002,Gériatrie,PIE,Séances,Obstétrique,Neurostimulateurs,Neuro. Chronique,2160
+2025,590780193,5905,6203,Pédiatrie,NON PIE,HC,Médecine,Neurologie médicale,Non spécifique,9962
+2025,800000044,8001,8001,Néonat.,PIE,HDJ,Peu Invasif,"Fièvre, Infection, Septicémie, VIH",Infectiologie,8400
+2025,620100057,6203,5903,Adulte,NON PIE,Séances,Chirurgie,Rhumatologie,Neuro. Chronique,8924
+2025,800000028,8001,5901,Gériatrie,PIE,HC,Séances,Dialyse,Non spécifique,2360
+2025,Hors région,Fuites,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Traumatologie avec acte classant non opératoire ou anesthésie,Infectiologie,5099
+2025,620003376,6202,6202,Néonat.,PIE,Séances,Obstétrique,Radiothérapie,Neuro. Chronique,9749
+2025,020000063,0201,0201,Adulte,NON PIE,HC,Médecine,"Mort-nés, décès et transferts précoces de nouveau-nés",Non spécifique,5840
+2025,600100168,6003,5902,Gériatrie,PIE,HDJ,Peu Invasif,"Maladies immunitaires, du Sang, des Organes hématopoïétiques, Tumeurs SID",Infectiologie,4427
+2025,620103440,6201,6003,Pédiatrie,NON PIE,Séances,Chirurgie,"Médecine inter spécialités, Autres symptômes ou motifs médicaux",Neuro. Chronique,7496
+2025,590816310,5902,Imprécis,Néonat.,PIE,HC,Séances,"Autres séj. sans acte, avec anesthésie, en ambulatoire (Aff. myéloP., peau, sein...)",Non spécifique,8028
+2025,600100861,6002,5904,Adulte,NON PIE,HDJ,Nouveau-nés,Chimiothérapie pour tumeur,Infectiologie,2059
+2025,600010862,6003,0202,Gériatrie,PIE,Séances,Obstétrique,Ophtalmologie,Neuro. Chronique,5323
+2025,620101501,6202,5905,Pédiatrie,NON PIE,HC,Médecine,Mise en place d'accès vasculaire,Non spécifique,4154
+2025,590782215,5904,6001,Néonat.,PIE,HDJ,Peu Invasif,"Effets nocifs, alcool, toxicologie, allergies",Infectiologie,5830
+2025,020000253,0201,6201,Adulte,NON PIE,Séances,Chirurgie,Hépato-Gastro-Entérologie,Neuro. Chronique,9337
+2025,590781803,5904,6002,Gériatrie,PIE,HC,Séances,Traumatologie et ablation de matériel de l'appareil locomoteur,Non spécifique,4483
+2025,590780250,5905,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Transplant. d'organes (hors greffes de moelle & cornée),Infectiologie,7209
+2025,590817458,5905,8001,Néonat.,PIE,Séances,Obstétrique,Transfusion,Neuro. Chronique,6705
+2025,590781902,5905,5903,Adulte,NON PIE,HC,Médecine,Cathétérismes vasculaires,Non spécifique,8402
+2025,600100721,6001,5901,Gériatrie,PIE,HDJ,Peu Invasif,ORL Stomato avec Acte classant non opératoire et endoscopies,Infectiologie,2363
+2025,620000026,8001,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,"Chirurgies autres de l'appareil locomoteur, amputations",Neuro. Chronique,6581
+2025,020004404,0202,6202,Néonat.,PIE,HC,Séances,Chirurgie de l'appareil génital masculin,Non spécifique,4325
+2025,800000069,8001,0201,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie Urologique,Infectiologie,5598
+2025,620100685,6202,5902,Gériatrie,PIE,Séances,Obstétrique,"ORL, Stomato",Neuro. Chronique,5938
+2025,620024208,5903,6003,Pédiatrie,NON PIE,HC,Médecine,Chirurgie ORL stomato,Non spécifique,2489
+2025,590782637,5905,Imprécis,Néonat.,PIE,HDJ,Peu Invasif,Chir. hépato-biliaire et pancréatique,Infectiologie,9657
+2025,590813507,5904,5904,Adulte,NON PIE,Séances,Chirurgie,Chirurgie inter spécialités,Neuro. Chronique,3991
+2025,590780383,5905,0202,Gériatrie,PIE,HC,Séances,"Chirurgie du rachis, Neuro-chirurgie",Non spécifique,1646
+2025,590780094,5902,5905,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Hépato-Gastro-Entérologie, sans acte opératoire, avec anesthésie",Infectiologie,1229
+2025,620118513,6201,6001,Néonat.,PIE,Séances,Obstétrique,Pneumologie,Neuro. Chronique,8560
+2025,590785374,5904,6201,Adulte,NON PIE,HC,Médecine,Chirurgie vasculaire,Non spécifique,9163
+2025,590780268,5905,6002,Gériatrie,PIE,HDJ,Peu Invasif,"Parages de plaies, Greffes de peau, des Tissus S/C",Infectiologie,9814
+2025,620100735,6202,6203,Pédiatrie,NON PIE,Séances,Chirurgie,"Chirurgie de la Thyroide, Parathyroide, du Tractus Thyréoglosse, endocrinologie",Neuro. Chronique,5734
+2025,600110175,6002,8001,Néonat.,PIE,HC,Séances,Aff. génito-urinaires avec Acte classant non opératoire et endoscopies,Non spécifique,5228
+2025,590782546,5905,5903,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie de la peau,Infectiologie,2284
+2025,620100099,6203,5901,Gériatrie,PIE,Séances,Obstétrique,Chirurgie Gynécologique,Neuro. Chronique,6268
+2025,020000287,0201,Attractivité,Pédiatrie,NON PIE,HC,Médecine,Dialyse (hors Séances),Non spécifique,9075
+2025,620100651,6202,6202,Néonat.,PIE,HDJ,Peu Invasif,"Diabète, Maladies métaboliques, Endocrinologie (hors complications)",Infectiologie,1379
+2025,590782298,5904,0201,Adulte,NON PIE,Séances,Chirurgie,"Stimulateurs, Défibrillateurs cardiaques",Neuro. Chronique,8313
+2025,600100713,6002,5902,Gériatrie,PIE,HC,Séances,"Aff. médicales des nouveau-nés, prématurés et de la période périnatale",Non spécifique,6589
+2025,590000188,5905,6003,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Commotions cérébrales, Traumatismes crâniens",Infectiologie,5352
+2025,590781571,5901,Imprécis,Néonat.,PIE,Séances,Obstétrique,Appareil génital masculin,Neuro. Chronique,9018
+2025,590008041,5904,5904,Adulte,NON PIE,HC,Médecine,Psychiatrie,Non spécifique,9111
+2025,590781795,5904,0202,Gériatrie,PIE,HDJ,Peu Invasif,"Chir. majeure de l'app. Locomoteur:  hanche, fémur, genou, épaule",Infectiologie,7824
+2025,800009920,8001,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Affections Cardio-vasculaires,Neuro. Chronique,7681
+2025,590006896,5904,6001,Néonat.,PIE,HC,Séances,Accouchements par voie basse,Non spécifique,7970
+2025,800002503,8001,6201,Adulte,NON PIE,HDJ,Nouveau-nés,"Explorations nocturnes, séjours de moins de 2 jours",Infectiologie,7272
+2025,800000093,0201,6002,Gériatrie,PIE,Séances,Obstétrique,"Arthroscopies, Biopsies ostéo-articulaires",Neuro. Chronique,3491
+2025,620101360,5903,6203,Pédiatrie,NON PIE,HC,Médecine,IVG,Non spécifique,7013
+2025,590782553,5905,8001,Néonat.,PIE,HDJ,Peu Invasif,Chirurgie du sein,Infectiologie,9807
+2025,620025346,6202,5903,Adulte,NON PIE,Séances,Chirurgie,Césariennes,Neuro. Chronique,7575
+2025,590781415,5903,5901,Gériatrie,PIE,HC,Séances,"Gynécologie, Sénologie (hors Obstétrique)",Non spécifique,6298
+2025,620006049,5903,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Chir. Digestive majeure : oesophage, estomac, grêle, côlon, rectum",Infectiologie,2944
+2025,800000085,8001,6202,Néonat.,PIE,Séances,Obstétrique,"Suivi thérap. d'affections connues, Allergologie, Rééducation, Convalescence",Neuro. Chronique,4356
+2025,590782652,5905,0201,Adulte,NON PIE,HC,Médecine,"Chir. Viscérale autre : rate, grêle, colon, proctologie, hernies",Non spécifique,9360
+2025,600100754,6001,5902,Gériatrie,PIE,HDJ,Peu Invasif,Uro-Néphrologie médicale (hors Séances),Infectiologie,9068
+2025,590790655,5905,6003,Pédiatrie,NON PIE,Séances,Chirurgie,"Endoscopies bronchiques, avec ou sans anesthésie",Neuro. Chronique,2608
+2025,620103432,8001,Imprécis,Néonat.,PIE,HC,Séances,"Chir. majeure sur le thorax, l'app. respiratoire, interventions sous thoracoscopie",Non spécifique,8189
+2025,020000261,0202,5904,Adulte,NON PIE,HDJ,Nouveau-nés,"Chir. pour Aff. des Org. Hématopoiétiques, Lymphomes, Leucémies, Tumeurs SID",Infectiologie,4659
+2025,620100750,6202,0202,Gériatrie,PIE,Séances,Obstétrique,"Aff. Cardio-vasculaire avec Acte classant non opératoire, ou anesthésie",Neuro. Chronique,3227
+2025,600100648,6002,5905,Pédiatrie,NON PIE,HC,Médecine,Obstétrique autre,Non spécifique,2495
+2025,600101984,6003,6001,Néonat.,PIE,HDJ,Peu Invasif,Traumatismes multiples graves,Infectiologie,6215
+2025,590782421,5905,6201,Adulte,NON PIE,Séances,Chirurgie,Aphérèse,Neuro. Chronique,2427
+2025,590781621,5901,6002,Gériatrie,PIE,HC,Séances,Chimiothérapie (hors séances),Non spécifique,4497
+2025,020000360,0202,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Chirurgie esthétique et de confort,Infectiologie,7452
+2025,020000071,0201,8001,Néonat.,PIE,Séances,Obstétrique,"Brûlures sans acte opératoire, avec anesthésie, en ambulatoire",Neuro. Chronique,3007
+2025,590781662,5904,5903,Adulte,NON PIE,HC,Médecine,"Chir. cardio-thoracique (hors transplant. d'organe), Pontages aorto-coronariens",Non spécifique,7876
+2025,620101337,6201,5901,Gériatrie,PIE,HDJ,Peu Invasif,"Chirurgie des nouveau-nés, prématurés et de la période périnatale",Infectiologie,6575
+2025,590780227,5905,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie pour brûlures,Neuro. Chronique,3569
+2025,590780342,5905,6202,Néonat.,PIE,HC,Séances,Radiothérapie (hors séances),Non spécifique,5165
+2025,590813176,5901,0201,Adulte,NON PIE,HDJ,Nouveau-nés,"Neurologie médicale avec Acte classant non opératoire, ou anesthésie",Infectiologie,2544
+2025,590052056,5901,5902,Gériatrie,PIE,Séances,Obstétrique,"Oxygénothérapie hyperbare, en séances",Neuro. Chronique,9119
+2025,590813382,5903,6003,Pédiatrie,NON PIE,HC,Médecine,Brûlures,Non spécifique,9200
+2025,800015729,8001,Imprécis,Néonat.,PIE,HDJ,Peu Invasif,"Traumatismes, allergies et empoisonnements sans acte opératoire, avec anesthésie, en ambulatoire",Infectiologie,2270
+2025,600018188,6003,5904,Adulte,NON PIE,Séances,Chirurgie,"Douleur chroniques, avec bloc ou infiltration, en ambulatoire",Neuro. Chronique,7448
+2025,800000051,8001,0202,Gériatrie,PIE,HC,Séances,"Greffe de moelle, Auto et Allogreffes de cellules souches",Non spécifique,2326
+2025,020004495,0201,5905,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Douleur et soins palliatifs,Infectiologie,6744
+2025,620101311,6201,6001,Néonat.,PIE,Séances,Obstétrique,Endoscopies digestives et biliaires avec ou sans anesthésie,Neuro. Chronique,6850
+2025,620100487,8001,6201,Adulte,NON PIE,HC,Médecine,Chirurgie Ophtalmologique et greffe de cornée,Non spécifique,2598
+2025,590781951,5905,6002,Gériatrie,PIE,HDJ,Peu Invasif,"Affections et traumatismes de la peau, gelures",Infectiologie,4429
+2025,800009466,8001,6203,Pédiatrie,NON PIE,Séances,Chirurgie,Chimiothérapie pour aff. Non tumorale,Neuro. Chronique,3670
+2025,590788964,5904,8001,Néonat.,PIE,HC,Séances,Neurostimulateurs,Non spécifique,1205
+2025,590001749,5903,5903,Adulte,NON PIE,HDJ,Nouveau-nés,Neurologie médicale,Infectiologie,3807
+2025,020000055,0201,5901,Gériatrie,PIE,Séances,Obstétrique,"Fièvre, Infection, Septicémie, VIH",Neuro. Chronique,3311
+2025,590815056,5903,Attractivité,Pédiatrie,NON PIE,HC,Médecine,Rhumatologie,Non spécifique,3547
+2025,620003350,6202,6202,Néonat.,PIE,HDJ,Peu Invasif,Dialyse,Infectiologie,2834
+2025,020010047,0201,0201,Adulte,NON PIE,Séances,Chirurgie,Traumatologie avec acte classant non opératoire ou anesthésie,Neuro. Chronique,2955
+2025,620105940,6203,5902,Gériatrie,PIE,HC,Séances,Radiothérapie,Non spécifique,5744
+2025,600013999,6003,6003,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Mort-nés, décès et transferts précoces de nouveau-nés",Infectiologie,8475
+2025,590781670,5904,Imprécis,Néonat.,PIE,Séances,Obstétrique,"Maladies immunitaires, du Sang, des Organes hématopoïétiques, Tumeurs SID",Neuro. Chronique,6872
+2025,800000036,8001,5904,Adulte,NON PIE,HC,Médecine,"Médecine inter spécialités, Autres symptômes ou motifs médicaux",Non spécifique,3671
+2025,020000048,0201,0202,Gériatrie,PIE,HDJ,Peu Invasif,"Autres séj. sans acte, avec anesthésie, en ambulatoire (Aff. myéloP., peau, sein...)",Infectiologie,1535
+2025,590806360,5905,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Chimiothérapie pour tumeur,Neuro. Chronique,2373
+2025,590780060,5902,6001,Néonat.,PIE,HC,Séances,Ophtalmologie,Non spécifique,3536
+2025,590784484,5904,6201,Adulte,NON PIE,HDJ,Nouveau-nés,Mise en place d'accès vasculaire,Infectiologie,7767
+2025,800013179,8001,6002,Gériatrie,PIE,Séances,Obstétrique,"Effets nocifs, alcool, toxicologie, allergies",Neuro. Chronique,3990
+2025,590780052,5902,6203,Pédiatrie,NON PIE,HC,Médecine,Hépato-Gastro-Entérologie,Non spécifique,1316
+2025,590782439,5905,8001,Néonat.,PIE,HDJ,Peu Invasif,Traumatologie et ablation de matériel de l'appareil locomoteur,Infectiologie,6755
+2025,590782207,5904,5903,Adulte,NON PIE,Séances,Chirurgie,Transplant. d'organes (hors greffes de moelle & cornée),Neuro. Chronique,1720
+2025,620116046,8001,5901,Gériatrie,PIE,HC,Séances,Transfusion,Non spécifique,4706
+2025,800000077,0201,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Cathétérismes vasculaires,Infectiologie,7432
+2025,020000022,0201,6202,Néonat.,PIE,Séances,Obstétrique,ORL Stomato avec Acte classant non opératoire et endoscopies,Neuro. Chronique,3047
+2025,600100572,6002,0201,Adulte,NON PIE,HC,Médecine,"Chirurgies autres de l'appareil locomoteur, amputations",Non spécifique,6406
+2025,590782645,5905,5902,Gériatrie,PIE,HDJ,Peu Invasif,Chirurgie de l'appareil génital masculin,Infectiologie,6956
+2025,590782256,5904,6003,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie Urologique,Neuro. Chronique,9755
+2025,620100677,6202,Imprécis,Néonat.,PIE,HC,Séances,"ORL, Stomato",Non spécifique,7450
+2025,590049565,5905,5904,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie ORL stomato,Infectiologie,1569
+2025,600100184,6003,0202,Gériatrie,PIE,Séances,Obstétrique,Chir. hépato-biliaire et pancréatique,Neuro. Chronique,9112
+2025,590781811,5904,5905,Pédiatrie,NON PIE,HC,Médecine,Chirurgie inter spécialités,Non spécifique,3817
+2025,620026690,6201,6001,Néonat.,PIE,HDJ,Peu Invasif,"Chirurgie du rachis, Neuro-chirurgie",Infectiologie,2062
+2025,590060455,5905,6201,Adulte,NON PIE,Séances,Chirurgie,"Hépato-Gastro-Entérologie, sans acte opératoire, avec anesthésie",Neuro. Chronique,5381
+2025,800000135,8001,6002,Gériatrie,PIE,HC,Séances,Pneumologie,Non spécifique,5877
+2025,590813747,5904,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Chirurgie vasculaire,Infectiologie,2091
+2025,590817839,5905,8001,Néonat.,PIE,Séances,Obstétrique,"Parages de plaies, Greffes de peau, des Tissus S/C",Neuro. Chronique,2827
+2025,800018491,8001,5903,Adulte,NON PIE,HC,Médecine,"Chirurgie de la Thyroide, Parathyroide, du Tractus Thyréoglosse, endocrinologie",Non spécifique,4576
+2025,590811006,5904,5901,Gériatrie,PIE,HDJ,Peu Invasif,Aff. génito-urinaires avec Acte classant non opératoire et endoscopies,Infectiologie,3436
+2025,590034815,5904,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie de la peau,Neuro. Chronique,8124
+2024,590782165,5904,5904,Adulte,NON PIE,HC,Médecine,Douleur et soins palliatifs,Non spécifique,2434
+2024,600018196,6003,0202,Gériatrie,PIE,HDJ,Peu Invasif,Endoscopies digestives et biliaires avec ou sans anesthésie,Infectiologie,1197
+2024,590780284,5905,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie Ophtalmologique et greffe de cornée,Neuro. Chronique,3599
+2024,590781605,5901,6001,Néonat.,PIE,HC,Séances,"Affections et traumatismes de la peau, gelures",Non spécifique,1794
+2024,590783239,5902,6201,Adulte,NON PIE,HDJ,Nouveau-nés,Chimiothérapie pour aff. Non tumorale,Infectiologie,5920
+2024,590797353,5905,6002,Gériatrie,PIE,Séances,Obstétrique,Neurostimulateurs,Neuro. Chronique,1452
+2024,590780193,5905,6203,Pédiatrie,NON PIE,HC,Médecine,Neurologie médicale,Non spécifique,5713
+2024,800000044,8001,8001,Néonat.,PIE,HDJ,Peu Invasif,"Fièvre, Infection, Septicémie, VIH",Infectiologie,2888
+2024,620100057,6203,5903,Adulte,NON PIE,Séances,Chirurgie,Rhumatologie,Neuro. Chronique,4336
+2024,800000028,8001,5901,Gériatrie,PIE,HC,Séances,Dialyse,Non spécifique,5207
+2024,Hors région,Fuites,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Traumatologie avec acte classant non opératoire ou anesthésie,Infectiologie,6908
+2024,620003376,6202,6202,Néonat.,PIE,Séances,Obstétrique,Radiothérapie,Neuro. Chronique,9038
+2024,020000063,0201,0201,Adulte,NON PIE,HC,Médecine,"Mort-nés, décès et transferts précoces de nouveau-nés",Non spécifique,7061
+2024,600100168,6003,5902,Gériatrie,PIE,HDJ,Peu Invasif,"Maladies immunitaires, du Sang, des Organes hématopoïétiques, Tumeurs SID",Infectiologie,3825
+2024,620103440,6201,6003,Pédiatrie,NON PIE,Séances,Chirurgie,"Médecine inter spécialités, Autres symptômes ou motifs médicaux",Neuro. Chronique,9822
+2024,590816310,5902,Imprécis,Néonat.,PIE,HC,Séances,"Autres séj. sans acte, avec anesthésie, en ambulatoire (Aff. myéloP., peau, sein...)",Non spécifique,5687
+2024,600100861,6002,5904,Adulte,NON PIE,HDJ,Nouveau-nés,Chimiothérapie pour tumeur,Infectiologie,7289
+2024,600010862,6003,0202,Gériatrie,PIE,Séances,Obstétrique,Ophtalmologie,Neuro. Chronique,6392
+2024,620101501,6202,5905,Pédiatrie,NON PIE,HC,Médecine,Mise en place d'accès vasculaire,Non spécifique,1442
+2024,590782215,5904,6001,Néonat.,PIE,HDJ,Peu Invasif,"Effets nocifs, alcool, toxicologie, allergies",Infectiologie,2801
+2024,020000253,0201,6201,Adulte,NON PIE,Séances,Chirurgie,Hépato-Gastro-Entérologie,Neuro. Chronique,2063
+2024,590781803,5904,6002,Gériatrie,PIE,HC,Séances,Traumatologie et ablation de matériel de l'appareil locomoteur,Non spécifique,5956
+2024,590780250,5905,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Transplant. d'organes (hors greffes de moelle & cornée),Infectiologie,3558
+2024,590817458,5905,8001,Néonat.,PIE,Séances,Obstétrique,Transfusion,Neuro. Chronique,9358
+2024,590781902,5905,5903,Adulte,NON PIE,HC,Médecine,Cathétérismes vasculaires,Non spécifique,4168
+2024,600100721,6001,5901,Gériatrie,PIE,HDJ,Peu Invasif,ORL Stomato avec Acte classant non opératoire et endoscopies,Infectiologie,7460
+2024,620000026,8001,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,"Chirurgies autres de l'appareil locomoteur, amputations",Neuro. Chronique,7540
+2024,020004404,0202,6202,Néonat.,PIE,HC,Séances,Chirurgie de l'appareil génital masculin,Non spécifique,6390
+2024,800000069,8001,0201,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie Urologique,Infectiologie,7646
+2024,620100685,6202,5902,Gériatrie,PIE,Séances,Obstétrique,"ORL, Stomato",Neuro. Chronique,9547
+2024,620024208,5903,6003,Pédiatrie,NON PIE,HC,Médecine,Chirurgie ORL stomato,Non spécifique,8815
+2024,590782637,5905,Imprécis,Néonat.,PIE,HDJ,Peu Invasif,Chir. hépato-biliaire et pancréatique,Infectiologie,6161
+2024,590813507,5904,5904,Adulte,NON PIE,Séances,Chirurgie,Chirurgie inter spécialités,Neuro. Chronique,8459
+2024,590780383,5905,0202,Gériatrie,PIE,HC,Séances,"Chirurgie du rachis, Neuro-chirurgie",Non spécifique,9057
+2024,590780094,5902,5905,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Hépato-Gastro-Entérologie, sans acte opératoire, avec anesthésie",Infectiologie,6063
+2024,620118513,6201,6001,Néonat.,PIE,Séances,Obstétrique,Pneumologie,Neuro. Chronique,1079
+2024,590785374,5904,6201,Adulte,NON PIE,HC,Médecine,Chirurgie vasculaire,Non spécifique,3163
+2024,590780268,5905,6002,Gériatrie,PIE,HDJ,Peu Invasif,"Parages de plaies, Greffes de peau, des Tissus S/C",Infectiologie,9436
+2024,620100735,6202,6203,Pédiatrie,NON PIE,Séances,Chirurgie,"Chirurgie de la Thyroide, Parathyroide, du Tractus Thyréoglosse, endocrinologie",Neuro. Chronique,8263
+2024,600110175,6002,8001,Néonat.,PIE,HC,Séances,Aff. génito-urinaires avec Acte classant non opératoire et endoscopies,Non spécifique,2677
+2024,590782546,5905,5903,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie de la peau,Infectiologie,2803
+2024,620100099,6203,5901,Gériatrie,PIE,Séances,Obstétrique,Chirurgie Gynécologique,Neuro. Chronique,4333
+2024,020000287,0201,Attractivité,Pédiatrie,NON PIE,HC,Médecine,Dialyse (hors Séances),Non spécifique,5892
+2024,620100651,6202,6202,Néonat.,PIE,HDJ,Peu Invasif,"Diabète, Maladies métaboliques, Endocrinologie (hors complications)",Infectiologie,8440
+2024,590782298,5904,0201,Adulte,NON PIE,Séances,Chirurgie,"Stimulateurs, Défibrillateurs cardiaques",Neuro. Chronique,3745
+2024,600100713,6002,5902,Gériatrie,PIE,HC,Séances,"Aff. médicales des nouveau-nés, prématurés et de la période périnatale",Non spécifique,7789
+2024,590000188,5905,6003,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Commotions cérébrales, Traumatismes crâniens",Infectiologie,8676
+2024,590781571,5901,Imprécis,Néonat.,PIE,Séances,Obstétrique,Appareil génital masculin,Neuro. Chronique,8026
+2024,590008041,5904,5904,Adulte,NON PIE,HC,Médecine,Psychiatrie,Non spécifique,2777
+2024,590781795,5904,0202,Gériatrie,PIE,HDJ,Peu Invasif,"Chir. majeure de l'app. Locomoteur:  hanche, fémur, genou, épaule",Infectiologie,6462
+2024,800009920,8001,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Affections Cardio-vasculaires,Neuro. Chronique,3195
+2024,590006896,5904,6001,Néonat.,PIE,HC,Séances,Accouchements par voie basse,Non spécifique,6702
+2024,800002503,8001,6201,Adulte,NON PIE,HDJ,Nouveau-nés,"Explorations nocturnes, séjours de moins de 2 jours",Infectiologie,9823
+2024,800000093,0201,6002,Gériatrie,PIE,Séances,Obstétrique,"Arthroscopies, Biopsies ostéo-articulaires",Neuro. Chronique,2621
+2024,620101360,5903,6203,Pédiatrie,NON PIE,HC,Médecine,IVG,Non spécifique,4272
+2024,590782553,5905,8001,Néonat.,PIE,HDJ,Peu Invasif,Chirurgie du sein,Infectiologie,1811
+2024,620025346,6202,5903,Adulte,NON PIE,Séances,Chirurgie,Césariennes,Neuro. Chronique,3471
+2024,590781415,5903,5901,Gériatrie,PIE,HC,Séances,"Gynécologie, Sénologie (hors Obstétrique)",Non spécifique,2737
+2024,620006049,5903,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Chir. Digestive majeure : oesophage, estomac, grêle, côlon, rectum",Infectiologie,9525
+2024,800000085,8001,6202,Néonat.,PIE,Séances,Obstétrique,"Suivi thérap. d'affections connues, Allergologie, Rééducation, Convalescence",Neuro. Chronique,6202
+2024,590782652,5905,0201,Adulte,NON PIE,HC,Médecine,"Chir. Viscérale autre : rate, grêle, colon, proctologie, hernies",Non spécifique,1507
+2024,600100754,6001,5902,Gériatrie,PIE,HDJ,Peu Invasif,Uro-Néphrologie médicale (hors Séances),Infectiologie,9305
+2024,590790655,5905,6003,Pédiatrie,NON PIE,Séances,Chirurgie,"Endoscopies bronchiques, avec ou sans anesthésie",Neuro. Chronique,9319
+2024,620103432,8001,Imprécis,Néonat.,PIE,HC,Séances,"Chir. majeure sur le thorax, l'app. respiratoire, interventions sous thoracoscopie",Non spécifique,6945
+2024,020000261,0202,5904,Adulte,NON PIE,HDJ,Nouveau-nés,"Chir. pour Aff. des Org. Hématopoiétiques, Lymphomes, Leucémies, Tumeurs SID",Infectiologie,5784
+2024,620100750,6202,0202,Gériatrie,PIE,Séances,Obstétrique,"Aff. Cardio-vasculaire avec Acte classant non opératoire, ou anesthésie",Neuro. Chronique,9978
+2024,600100648,6002,5905,Pédiatrie,NON PIE,HC,Médecine,Obstétrique autre,Non spécifique,4866
+2024,600101984,6003,6001,Néonat.,PIE,HDJ,Peu Invasif,Traumatismes multiples graves,Infectiologie,4952
+2024,590782421,5905,6201,Adulte,NON PIE,Séances,Chirurgie,Aphérèse,Neuro. Chronique,4834
+2024,590781621,5901,6002,Gériatrie,PIE,HC,Séances,Chimiothérapie (hors séances),Non spécifique,6826
+2024,020000360,0202,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Chirurgie esthétique et de confort,Infectiologie,9748
+2024,020000071,0201,8001,Néonat.,PIE,Séances,Obstétrique,"Brûlures sans acte opératoire, avec anesthésie, en ambulatoire",Neuro. Chronique,5063
+2024,590781662,5904,5903,Adulte,NON PIE,HC,Médecine,"Chir. cardio-thoracique (hors transplant. d'organe), Pontages aorto-coronariens",Non spécifique,8788
+2024,620101337,6201,5901,Gériatrie,PIE,HDJ,Peu Invasif,"Chirurgie des nouveau-nés, prématurés et de la période périnatale",Infectiologie,7812
+2024,590780227,5905,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie pour brûlures,Neuro. Chronique,2159
+2024,590780342,5905,6202,Néonat.,PIE,HC,Séances,Radiothérapie (hors séances),Non spécifique,3717
+2024,590813176,5901,0201,Adulte,NON PIE,HDJ,Nouveau-nés,"Neurologie médicale avec Acte classant non opératoire, ou anesthésie",Infectiologie,8251
+2024,590052056,5901,5902,Gériatrie,PIE,Séances,Obstétrique,"Oxygénothérapie hyperbare, en séances",Neuro. Chronique,2386
+2024,590813382,5903,6003,Pédiatrie,NON PIE,HC,Médecine,Brûlures,Non spécifique,3380
+2024,800015729,8001,Imprécis,Néonat.,PIE,HDJ,Peu Invasif,"Traumatismes, allergies et empoisonnements sans acte opératoire, avec anesthésie, en ambulatoire",Infectiologie,7012
+2024,600018188,6003,5904,Adulte,NON PIE,Séances,Chirurgie,"Douleur chroniques, avec bloc ou infiltration, en ambulatoire",Neuro. Chronique,7688
+2024,800000051,8001,0202,Gériatrie,PIE,HC,Séances,"Greffe de moelle, Auto et Allogreffes de cellules souches",Non spécifique,1223
+2024,020004495,0201,5905,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Douleur et soins palliatifs,Infectiologie,3699
+2024,620101311,6201,6001,Néonat.,PIE,Séances,Obstétrique,Endoscopies digestives et biliaires avec ou sans anesthésie,Neuro. Chronique,1606
+2024,620100487,8001,6201,Adulte,NON PIE,HC,Médecine,Chirurgie Ophtalmologique et greffe de cornée,Non spécifique,7020
+2024,590781951,5905,6002,Gériatrie,PIE,HDJ,Peu Invasif,"Affections et traumatismes de la peau, gelures",Infectiologie,1056
+2024,800009466,8001,6203,Pédiatrie,NON PIE,Séances,Chirurgie,Chimiothérapie pour aff. Non tumorale,Neuro. Chronique,6746
+2024,590788964,5904,8001,Néonat.,PIE,HC,Séances,Neurostimulateurs,Non spécifique,9238
+2024,590001749,5903,5903,Adulte,NON PIE,HDJ,Nouveau-nés,Neurologie médicale,Infectiologie,6415
+2024,020000055,0201,5901,Gériatrie,PIE,Séances,Obstétrique,"Fièvre, Infection, Septicémie, VIH",Neuro. Chronique,9227
+2024,590815056,5903,Attractivité,Pédiatrie,NON PIE,HC,Médecine,Rhumatologie,Non spécifique,3076
+2024,620003350,6202,6202,Néonat.,PIE,HDJ,Peu Invasif,Dialyse,Infectiologie,9759
+2024,020010047,0201,0201,Adulte,NON PIE,Séances,Chirurgie,Traumatologie avec acte classant non opératoire ou anesthésie,Neuro. Chronique,9128
+2024,620105940,6203,5902,Gériatrie,PIE,HC,Séances,Radiothérapie,Non spécifique,2788
+2024,600013999,6003,6003,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Mort-nés, décès et transferts précoces de nouveau-nés",Infectiologie,2208
+2024,590781670,5904,Imprécis,Néonat.,PIE,Séances,Obstétrique,"Maladies immunitaires, du Sang, des Organes hématopoïétiques, Tumeurs SID",Neuro. Chronique,6073
+2024,800000036,8001,5904,Adulte,NON PIE,HC,Médecine,"Médecine inter spécialités, Autres symptômes ou motifs médicaux",Non spécifique,6093
+2024,020000048,0201,0202,Gériatrie,PIE,HDJ,Peu Invasif,"Autres séj. sans acte, avec anesthésie, en ambulatoire (Aff. myéloP., peau, sein...)",Infectiologie,2618
+2024,590806360,5905,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Chimiothérapie pour tumeur,Neuro. Chronique,7685
+2024,590780060,5902,6001,Néonat.,PIE,HC,Séances,Ophtalmologie,Non spécifique,5391
+2024,590784484,5904,6201,Adulte,NON PIE,HDJ,Nouveau-nés,Mise en place d'accès vasculaire,Infectiologie,8249
+2024,800013179,8001,6002,Gériatrie,PIE,Séances,Obstétrique,"Effets nocifs, alcool, toxicologie, allergies",Neuro. Chronique,7981
+2024,590780052,5902,6203,Pédiatrie,NON PIE,HC,Médecine,Hépato-Gastro-Entérologie,Non spécifique,6508
+2024,590782439,5905,8001,Néonat.,PIE,HDJ,Peu Invasif,Traumatologie et ablation de matériel de l'appareil locomoteur,Infectiologie,2617
+2024,590782207,5904,5903,Adulte,NON PIE,Séances,Chirurgie,Transplant. d'organes (hors greffes de moelle & cornée),Neuro. Chronique,3927
+2024,620116046,8001,5901,Gériatrie,PIE,HC,Séances,Transfusion,Non spécifique,3994
+2024,800000077,0201,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Cathétérismes vasculaires,Infectiologie,3695
+2024,020000022,0201,6202,Néonat.,PIE,Séances,Obstétrique,ORL Stomato avec Acte classant non opératoire et endoscopies,Neuro. Chronique,3742
+2024,600100572,6002,0201,Adulte,NON PIE,HC,Médecine,"Chirurgies autres de l'appareil locomoteur, amputations",Non spécifique,5295
+2024,590782645,5905,5902,Gériatrie,PIE,HDJ,Peu Invasif,Chirurgie de l'appareil génital masculin,Infectiologie,2617
+2024,590782256,5904,6003,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie Urologique,Neuro. Chronique,1820
+2024,620100677,6202,Imprécis,Néonat.,PIE,HC,Séances,"ORL, Stomato",Non spécifique,3573
+2024,590049565,5905,5904,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie ORL stomato,Infectiologie,7096
+2024,600100184,6003,0202,Gériatrie,PIE,Séances,Obstétrique,Chir. hépato-biliaire et pancréatique,Neuro. Chronique,6119
+2024,590781811,5904,5905,Pédiatrie,NON PIE,HC,Médecine,Chirurgie inter spécialités,Non spécifique,4262
+2024,620026690,6201,6001,Néonat.,PIE,HDJ,Peu Invasif,"Chirurgie du rachis, Neuro-chirurgie",Infectiologie,1816
+2024,590060455,5905,6201,Adulte,NON PIE,Séances,Chirurgie,"Hépato-Gastro-Entérologie, sans acte opératoire, avec anesthésie",Neuro. Chronique,5144
+2024,800000135,8001,6002,Gériatrie,PIE,HC,Séances,Pneumologie,Non spécifique,6180
+2024,590813747,5904,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Chirurgie vasculaire,Infectiologie,5050
+2024,590817839,5905,8001,Néonat.,PIE,Séances,Obstétrique,"Parages de plaies, Greffes de peau, des Tissus S/C",Neuro. Chronique,2638
+2024,800018491,8001,5903,Adulte,NON PIE,HC,Médecine,"Chirurgie de la Thyroide, Parathyroide, du Tractus Thyréoglosse, endocrinologie",Non spécifique,8565
+2024,590811006,5904,5901,Gériatrie,PIE,HDJ,Peu Invasif,Aff. génito-urinaires avec Acte classant non opératoire et endoscopies,Infectiologie,1714
+2024,590034815,5904,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie de la peau,Neuro. Chronique,6007
+2023,590782165,5904,5904,Adulte,NON PIE,HC,Médecine,Douleur et soins palliatifs,Non spécifique,1437
+2023,600018196,6003,0202,Gériatrie,PIE,HDJ,Peu Invasif,Endoscopies digestives et biliaires avec ou sans anesthésie,Infectiologie,6328
+2023,590780284,5905,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie Ophtalmologique et greffe de cornée,Neuro. Chronique,3560
+2023,590781605,5901,6001,Néonat.,PIE,HC,Séances,"Affections et traumatismes de la peau, gelures",Non spécifique,5329
+2023,590783239,5902,6201,Adulte,NON PIE,HDJ,Nouveau-nés,Chimiothérapie pour aff. Non tumorale,Infectiologie,3676
+2023,590797353,5905,6002,Gériatrie,PIE,Séances,Obstétrique,Neurostimulateurs,Neuro. Chronique,8327
+2023,590780193,5905,6203,Pédiatrie,NON PIE,HC,Médecine,Neurologie médicale,Non spécifique,2173
+2023,800000044,8001,8001,Néonat.,PIE,HDJ,Peu Invasif,"Fièvre, Infection, Septicémie, VIH",Infectiologie,7546
+2023,620100057,6203,5903,Adulte,NON PIE,Séances,Chirurgie,Rhumatologie,Neuro. Chronique,6903
+2023,800000028,8001,5901,Gériatrie,PIE,HC,Séances,Dialyse,Non spécifique,4083
+2023,Hors région,Fuites,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Traumatologie avec acte classant non opératoire ou anesthésie,Infectiologie,5066
+2023,620003376,6202,6202,Néonat.,PIE,Séances,Obstétrique,Radiothérapie,Neuro. Chronique,6501
+2023,020000063,0201,0201,Adulte,NON PIE,HC,Médecine,"Mort-nés, décès et transferts précoces de nouveau-nés",Non spécifique,2294
+2023,600100168,6003,5902,Gériatrie,PIE,HDJ,Peu Invasif,"Maladies immunitaires, du Sang, des Organes hématopoïétiques, Tumeurs SID",Infectiologie,5328
+2023,620103440,6201,6003,Pédiatrie,NON PIE,Séances,Chirurgie,"Médecine inter spécialités, Autres symptômes ou motifs médicaux",Neuro. Chronique,6745
+2023,590816310,5902,Imprécis,Néonat.,PIE,HC,Séances,"Autres séj. sans acte, avec anesthésie, en ambulatoire (Aff. myéloP., peau, sein...)",Non spécifique,3272
+2023,600100861,6002,5904,Adulte,NON PIE,HDJ,Nouveau-nés,Chimiothérapie pour tumeur,Infectiologie,2011
+2023,600010862,6003,0202,Gériatrie,PIE,Séances,Obstétrique,Ophtalmologie,Neuro. Chronique,1385
+2023,620101501,6202,5905,Pédiatrie,NON PIE,HC,Médecine,Mise en place d'accès vasculaire,Non spécifique,1687
+2023,590782215,5904,6001,Néonat.,PIE,HDJ,Peu Invasif,"Effets nocifs, alcool, toxicologie, allergies",Infectiologie,6270
+2023,020000253,0201,6201,Adulte,NON PIE,Séances,Chirurgie,Hépato-Gastro-Entérologie,Neuro. Chronique,7725
+2023,590781803,5904,6002,Gériatrie,PIE,HC,Séances,Traumatologie et ablation de matériel de l'appareil locomoteur,Non spécifique,4906
+2023,590780250,5905,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Transplant. d'organes (hors greffes de moelle & cornée),Infectiologie,1953
+2023,590817458,5905,8001,Néonat.,PIE,Séances,Obstétrique,Transfusion,Neuro. Chronique,7869
+2023,590781902,5905,5903,Adulte,NON PIE,HC,Médecine,Cathétérismes vasculaires,Non spécifique,6716
+2023,600100721,6001,5901,Gériatrie,PIE,HDJ,Peu Invasif,ORL Stomato avec Acte classant non opératoire et endoscopies,Infectiologie,5310
+2023,620000026,8001,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,"Chirurgies autres de l'appareil locomoteur, amputations",Neuro. Chronique,4893
+2023,020004404,0202,6202,Néonat.,PIE,HC,Séances,Chirurgie de l'appareil génital masculin,Non spécifique,2264
+2023,800000069,8001,0201,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie Urologique,Infectiologie,5976
+2023,620100685,6202,5902,Gériatrie,PIE,Séances,Obstétrique,"ORL, Stomato",Neuro. Chronique,3746
+2023,620024208,5903,6003,Pédiatrie,NON PIE,HC,Médecine,Chirurgie ORL stomato,Non spécifique,1102
+2023,590782637,5905,Imprécis,Néonat.,PIE,HDJ,Peu Invasif,Chir. hépato-biliaire et pancréatique,Infectiologie,9323
+2023,590813507,5904,5904,Adulte,NON PIE,Séances,Chirurgie,Chirurgie inter spécialités,Neuro. Chronique,5473
+2023,590780383,5905,0202,Gériatrie,PIE,HC,Séances,"Chirurgie du rachis, Neuro-chirurgie",Non spécifique,4588
+2023,590780094,5902,5905,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Hépato-Gastro-Entérologie, sans acte opératoire, avec anesthésie",Infectiologie,1396
+2023,620118513,6201,6001,Néonat.,PIE,Séances,Obstétrique,Pneumologie,Neuro. Chronique,4460
+2023,590785374,5904,6201,Adulte,NON PIE,HC,Médecine,Chirurgie vasculaire,Non spécifique,7278
+2023,590780268,5905,6002,Gériatrie,PIE,HDJ,Peu Invasif,"Parages de plaies, Greffes de peau, des Tissus S/C",Infectiologie,6070
+2023,620100735,6202,6203,Pédiatrie,NON PIE,Séances,Chirurgie,"Chirurgie de la Thyroide, Parathyroide, du Tractus Thyréoglosse, endocrinologie",Neuro. Chronique,6631
+2023,600110175,6002,8001,Néonat.,PIE,HC,Séances,Aff. génito-urinaires avec Acte classant non opératoire et endoscopies,Non spécifique,7336
+2023,590782546,5905,5903,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie de la peau,Infectiologie,5624
+2023,620100099,6203,5901,Gériatrie,PIE,Séances,Obstétrique,Chirurgie Gynécologique,Neuro. Chronique,4177
+2023,020000287,0201,Attractivité,Pédiatrie,NON PIE,HC,Médecine,Dialyse (hors Séances),Non spécifique,8331
+2023,620100651,6202,6202,Néonat.,PIE,HDJ,Peu Invasif,"Diabète, Maladies métaboliques, Endocrinologie (hors complications)",Infectiologie,6657
+2023,590782298,5904,0201,Adulte,NON PIE,Séances,Chirurgie,"Stimulateurs, Défibrillateurs cardiaques",Neuro. Chronique,4469
+2023,600100713,6002,5902,Gériatrie,PIE,HC,Séances,"Aff. médicales des nouveau-nés, prématurés et de la période périnatale",Non spécifique,1244
+2023,590000188,5905,6003,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Commotions cérébrales, Traumatismes crâniens",Infectiologie,9625
+2023,590781571,5901,Imprécis,Néonat.,PIE,Séances,Obstétrique,Appareil génital masculin,Neuro. Chronique,8598
+2023,590008041,5904,5904,Adulte,NON PIE,HC,Médecine,Psychiatrie,Non spécifique,6343
+2023,590781795,5904,0202,Gériatrie,PIE,HDJ,Peu Invasif,"Chir. majeure de l'app. Locomoteur:  hanche, fémur, genou, épaule",Infectiologie,7236
+2023,800009920,8001,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Affections Cardio-vasculaires,Neuro. Chronique,3645
+2023,590006896,5904,6001,Néonat.,PIE,HC,Séances,Accouchements par voie basse,Non spécifique,2298
+2023,800002503,8001,6201,Adulte,NON PIE,HDJ,Nouveau-nés,"Explorations nocturnes, séjours de moins de 2 jours",Infectiologie,8901
+2023,800000093,0201,6002,Gériatrie,PIE,Séances,Obstétrique,"Arthroscopies, Biopsies ostéo-articulaires",Neuro. Chronique,6277
+2023,620101360,5903,6203,Pédiatrie,NON PIE,HC,Médecine,IVG,Non spécifique,2248
+2023,590782553,5905,8001,Néonat.,PIE,HDJ,Peu Invasif,Chirurgie du sein,Infectiologie,8134
+2023,620025346,6202,5903,Adulte,NON PIE,Séances,Chirurgie,Césariennes,Neuro. Chronique,1480
+2023,590781415,5903,5901,Gériatrie,PIE,HC,Séances,"Gynécologie, Sénologie (hors Obstétrique)",Non spécifique,6835
+2023,620006049,5903,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Chir. Digestive majeure : oesophage, estomac, grêle, côlon, rectum",Infectiologie,3674
+2023,800000085,8001,6202,Néonat.,PIE,Séances,Obstétrique,"Suivi thérap. d'affections connues, Allergologie, Rééducation, Convalescence",Neuro. Chronique,5593
+2023,590782652,5905,0201,Adulte,NON PIE,HC,Médecine,"Chir. Viscérale autre : rate, grêle, colon, proctologie, hernies",Non spécifique,2518
+2023,600100754,6001,5902,Gériatrie,PIE,HDJ,Peu Invasif,Uro-Néphrologie médicale (hors Séances),Infectiologie,6100
+2023,590790655,5905,6003,Pédiatrie,NON PIE,Séances,Chirurgie,"Endoscopies bronchiques, avec ou sans anesthésie",Neuro. Chronique,8447
+2023,620103432,8001,Imprécis,Néonat.,PIE,HC,Séances,"Chir. majeure sur le thorax, l'app. respiratoire, interventions sous thoracoscopie",Non spécifique,5927
+2023,020000261,0202,5904,Adulte,NON PIE,HDJ,Nouveau-nés,"Chir. pour Aff. des Org. Hématopoiétiques, Lymphomes, Leucémies, Tumeurs SID",Infectiologie,3604
+2023,620100750,6202,0202,Gériatrie,PIE,Séances,Obstétrique,"Aff. Cardio-vasculaire avec Acte classant non opératoire, ou anesthésie",Neuro. Chronique,4398
+2023,600100648,6002,5905,Pédiatrie,NON PIE,HC,Médecine,Obstétrique autre,Non spécifique,6583
+2023,600101984,6003,6001,Néonat.,PIE,HDJ,Peu Invasif,Traumatismes multiples graves,Infectiologie,1786
+2023,590782421,5905,6201,Adulte,NON PIE,Séances,Chirurgie,Aphérèse,Neuro. Chronique,1978
+2023,590781621,5901,6002,Gériatrie,PIE,HC,Séances,Chimiothérapie (hors séances),Non spécifique,9122
+2023,020000360,0202,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Chirurgie esthétique et de confort,Infectiologie,7404
+2023,020000071,0201,8001,Néonat.,PIE,Séances,Obstétrique,"Brûlures sans acte opératoire, avec anesthésie, en ambulatoire",Neuro. Chronique,8005
+2023,590781662,5904,5903,Adulte,NON PIE,HC,Médecine,"Chir. cardio-thoracique (hors transplant. d'organe), Pontages aorto-coronariens",Non spécifique,3024
+2023,620101337,6201,5901,Gériatrie,PIE,HDJ,Peu Invasif,"Chirurgie des nouveau-nés, prématurés et de la période périnatale",Infectiologie,8666
+2023,590780227,5905,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie pour brûlures,Neuro. Chronique,7724
+2023,590780342,5905,6202,Néonat.,PIE,HC,Séances,Radiothérapie (hors séances),Non spécifique,1417
+2023,590813176,5901,0201,Adulte,NON PIE,HDJ,Nouveau-nés,"Neurologie médicale avec Acte classant non opératoire, ou anesthésie",Infectiologie,4174
+2023,590052056,5901,5902,Gériatrie,PIE,Séances,Obstétrique,"Oxygénothérapie hyperbare, en séances",Neuro. Chronique,5503
+2023,590813382,5903,6003,Pédiatrie,NON PIE,HC,Médecine,Brûlures,Non spécifique,4632
+2023,800015729,8001,Imprécis,Néonat.,PIE,HDJ,Peu Invasif,"Traumatismes, allergies et empoisonnements sans acte opératoire, avec anesthésie, en ambulatoire",Infectiologie,8961
+2023,600018188,6003,5904,Adulte,NON PIE,Séances,Chirurgie,"Douleur chroniques, avec bloc ou infiltration, en ambulatoire",Neuro. Chronique,4804
+2023,800000051,8001,0202,Gériatrie,PIE,HC,Séances,"Greffe de moelle, Auto et Allogreffes de cellules souches",Non spécifique,3663
+2023,020004495,0201,5905,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Douleur et soins palliatifs,Infectiologie,4842
+2023,620101311,6201,6001,Néonat.,PIE,Séances,Obstétrique,Endoscopies digestives et biliaires avec ou sans anesthésie,Neuro. Chronique,4818
+2023,620100487,8001,6201,Adulte,NON PIE,HC,Médecine,Chirurgie Ophtalmologique et greffe de cornée,Non spécifique,6166
+2023,590781951,5905,6002,Gériatrie,PIE,HDJ,Peu Invasif,"Affections et traumatismes de la peau, gelures",Infectiologie,5074
+2023,800009466,8001,6203,Pédiatrie,NON PIE,Séances,Chirurgie,Chimiothérapie pour aff. Non tumorale,Neuro. Chronique,3280
+2023,590788964,5904,8001,Néonat.,PIE,HC,Séances,Neurostimulateurs,Non spécifique,7758
+2023,590001749,5903,5903,Adulte,NON PIE,HDJ,Nouveau-nés,Neurologie médicale,Infectiologie,7169
+2023,020000055,0201,5901,Gériatrie,PIE,Séances,Obstétrique,"Fièvre, Infection, Septicémie, VIH",Neuro. Chronique,3235
+2023,590815056,5903,Attractivité,Pédiatrie,NON PIE,HC,Médecine,Rhumatologie,Non spécifique,8323
+2023,620003350,6202,6202,Néonat.,PIE,HDJ,Peu Invasif,Dialyse,Infectiologie,4981
+2023,020010047,0201,0201,Adulte,NON PIE,Séances,Chirurgie,Traumatologie avec acte classant non opératoire ou anesthésie,Neuro. Chronique,2201
+2023,620105940,6203,5902,Gériatrie,PIE,HC,Séances,Radiothérapie,Non spécifique,2739
+2023,600013999,6003,6003,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Mort-nés, décès et transferts précoces de nouveau-nés",Infectiologie,3161
+2023,590781670,5904,Imprécis,Néonat.,PIE,Séances,Obstétrique,"Maladies immunitaires, du Sang, des Organes hématopoïétiques, Tumeurs SID",Neuro. Chronique,4671
+2023,800000036,8001,5904,Adulte,NON PIE,HC,Médecine,"Médecine inter spécialités, Autres symptômes ou motifs médicaux",Non spécifique,2066
+2023,020000048,0201,0202,Gériatrie,PIE,HDJ,Peu Invasif,"Autres séj. sans acte, avec anesthésie, en ambulatoire (Aff. myéloP., peau, sein...)",Infectiologie,1710
+2023,590806360,5905,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Chimiothérapie pour tumeur,Neuro. Chronique,4586
+2023,590780060,5902,6001,Néonat.,PIE,HC,Séances,Ophtalmologie,Non spécifique,7174
+2023,590784484,5904,6201,Adulte,NON PIE,HDJ,Nouveau-nés,Mise en place d'accès vasculaire,Infectiologie,4316
+2023,800013179,8001,6002,Gériatrie,PIE,Séances,Obstétrique,"Effets nocifs, alcool, toxicologie, allergies",Neuro. Chronique,6167
+2023,590780052,5902,6203,Pédiatrie,NON PIE,HC,Médecine,Hépato-Gastro-Entérologie,Non spécifique,4677
+2023,590782439,5905,8001,Néonat.,PIE,HDJ,Peu Invasif,Traumatologie et ablation de matériel de l'appareil locomoteur,Infectiologie,2218
+2023,590782207,5904,5903,Adulte,NON PIE,Séances,Chirurgie,Transplant. d'organes (hors greffes de moelle & cornée),Neuro. Chronique,9224
+2023,620116046,8001,5901,Gériatrie,PIE,HC,Séances,Transfusion,Non spécifique,7950
+2023,800000077,0201,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Cathétérismes vasculaires,Infectiologie,6024
+2023,020000022,0201,6202,Néonat.,PIE,Séances,Obstétrique,ORL Stomato avec Acte classant non opératoire et endoscopies,Neuro. Chronique,3076
+2023,600100572,6002,0201,Adulte,NON PIE,HC,Médecine,"Chirurgies autres de l'appareil locomoteur, amputations",Non spécifique,4848
+2023,590782645,5905,5902,Gériatrie,PIE,HDJ,Peu Invasif,Chirurgie de l'appareil génital masculin,Infectiologie,6980
+2023,590782256,5904,6003,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie Urologique,Neuro. Chronique,4980
+2023,620100677,6202,Imprécis,Néonat.,PIE,HC,Séances,"ORL, Stomato",Non spécifique,7237
+2023,590049565,5905,5904,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie ORL stomato,Infectiologie,2697
+2023,600100184,6003,0202,Gériatrie,PIE,Séances,Obstétrique,Chir. hépato-biliaire et pancréatique,Neuro. Chronique,3377
+2023,590781811,5904,5905,Pédiatrie,NON PIE,HC,Médecine,Chirurgie inter spécialités,Non spécifique,8920
+2023,620026690,6201,6001,Néonat.,PIE,HDJ,Peu Invasif,"Chirurgie du rachis, Neuro-chirurgie",Infectiologie,7738
+2023,590060455,5905,6201,Adulte,NON PIE,Séances,Chirurgie,"Hépato-Gastro-Entérologie, sans acte opératoire, avec anesthésie",Neuro. Chronique,1943
+2023,800000135,8001,6002,Gériatrie,PIE,HC,Séances,Pneumologie,Non spécifique,3615
+2023,590813747,5904,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Chirurgie vasculaire,Infectiologie,6157
+2023,590817839,5905,8001,Néonat.,PIE,Séances,Obstétrique,"Parages de plaies, Greffes de peau, des Tissus S/C",Neuro. Chronique,1361
+2023,800018491,8001,5903,Adulte,NON PIE,HC,Médecine,"Chirurgie de la Thyroide, Parathyroide, du Tractus Thyréoglosse, endocrinologie",Non spécifique,8639
+2023,590811006,5904,5901,Gériatrie,PIE,HDJ,Peu Invasif,Aff. génito-urinaires avec Acte classant non opératoire et endoscopies,Infectiologie,6468
+2023,590034815,5904,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie de la peau,Neuro. Chronique,6111
+2022,590782165,5904,5904,Adulte,NON PIE,HC,Médecine,Douleur et soins palliatifs,Non spécifique,2682
+2022,600018196,6003,0202,Gériatrie,PIE,HDJ,Peu Invasif,Endoscopies digestives et biliaires avec ou sans anesthésie,Infectiologie,8998
+2022,590780284,5905,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie Ophtalmologique et greffe de cornée,Neuro. Chronique,3374
+2022,590781605,5901,6001,Néonat.,PIE,HC,Séances,"Affections et traumatismes de la peau, gelures",Non spécifique,3676
+2022,590783239,5902,6201,Adulte,NON PIE,HDJ,Nouveau-nés,Chimiothérapie pour aff. Non tumorale,Infectiologie,7452
+2022,590797353,5905,6002,Gériatrie,PIE,Séances,Obstétrique,Neurostimulateurs,Neuro. Chronique,4362
+2022,590780193,5905,6203,Pédiatrie,NON PIE,HC,Médecine,Neurologie médicale,Non spécifique,5375
+2022,800000044,8001,8001,Néonat.,PIE,HDJ,Peu Invasif,"Fièvre, Infection, Septicémie, VIH",Infectiologie,9341
+2022,620100057,6203,5903,Adulte,NON PIE,Séances,Chirurgie,Rhumatologie,Neuro. Chronique,3734
+2022,800000028,8001,5901,Gériatrie,PIE,HC,Séances,Dialyse,Non spécifique,9758
+2022,Hors région,Fuites,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Traumatologie avec acte classant non opératoire ou anesthésie,Infectiologie,5826
+2022,620003376,6202,6202,Néonat.,PIE,Séances,Obstétrique,Radiothérapie,Neuro. Chronique,1585
+2022,020000063,0201,0201,Adulte,NON PIE,HC,Médecine,"Mort-nés, décès et transferts précoces de nouveau-nés",Non spécifique,5696
+2022,600100168,6003,5902,Gériatrie,PIE,HDJ,Peu Invasif,"Maladies immunitaires, du Sang, des Organes hématopoïétiques, Tumeurs SID",Infectiologie,2450
+2022,620103440,6201,6003,Pédiatrie,NON PIE,Séances,Chirurgie,"Médecine inter spécialités, Autres symptômes ou motifs médicaux",Neuro. Chronique,9088
+2022,590816310,5902,Imprécis,Néonat.,PIE,HC,Séances,"Autres séj. sans acte, avec anesthésie, en ambulatoire (Aff. myéloP., peau, sein...)",Non spécifique,2129
+2022,600100861,6002,5904,Adulte,NON PIE,HDJ,Nouveau-nés,Chimiothérapie pour tumeur,Infectiologie,5518
+2022,600010862,6003,0202,Gériatrie,PIE,Séances,Obstétrique,Ophtalmologie,Neuro. Chronique,5429
+2022,620101501,6202,5905,Pédiatrie,NON PIE,HC,Médecine,Mise en place d'accès vasculaire,Non spécifique,2648
+2022,590782215,5904,6001,Néonat.,PIE,HDJ,Peu Invasif,"Effets nocifs, alcool, toxicologie, allergies",Infectiologie,1343
+2022,020000253,0201,6201,Adulte,NON PIE,Séances,Chirurgie,Hépato-Gastro-Entérologie,Neuro. Chronique,2965
+2022,590781803,5904,6002,Gériatrie,PIE,HC,Séances,Traumatologie et ablation de matériel de l'appareil locomoteur,Non spécifique,8654
+2022,590780250,5905,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Transplant. d'organes (hors greffes de moelle & cornée),Infectiologie,2592
+2022,590817458,5905,8001,Néonat.,PIE,Séances,Obstétrique,Transfusion,Neuro. Chronique,9597
+2022,590781902,5905,5903,Adulte,NON PIE,HC,Médecine,Cathétérismes vasculaires,Non spécifique,3132
+2022,600100721,6001,5901,Gériatrie,PIE,HDJ,Peu Invasif,ORL Stomato avec Acte classant non opératoire et endoscopies,Infectiologie,7215
+2022,620000026,8001,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,"Chirurgies autres de l'appareil locomoteur, amputations",Neuro. Chronique,4778
+2022,020004404,0202,6202,Néonat.,PIE,HC,Séances,Chirurgie de l'appareil génital masculin,Non spécifique,7711
+2022,800000069,8001,0201,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie Urologique,Infectiologie,1455
+2022,620100685,6202,5902,Gériatrie,PIE,Séances,Obstétrique,"ORL, Stomato",Neuro. Chronique,1115
+2022,620024208,5903,6003,Pédiatrie,NON PIE,HC,Médecine,Chirurgie ORL stomato,Non spécifique,7554
+2022,590782637,5905,Imprécis,Néonat.,PIE,HDJ,Peu Invasif,Chir. hépato-biliaire et pancréatique,Infectiologie,2083
+2022,590813507,5904,5904,Adulte,NON PIE,Séances,Chirurgie,Chirurgie inter spécialités,Neuro. Chronique,8103
+2022,590780383,5905,0202,Gériatrie,PIE,HC,Séances,"Chirurgie du rachis, Neuro-chirurgie",Non spécifique,3839
+2022,590780094,5902,5905,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Hépato-Gastro-Entérologie, sans acte opératoire, avec anesthésie",Infectiologie,9196
+2022,620118513,6201,6001,Néonat.,PIE,Séances,Obstétrique,Pneumologie,Neuro. Chronique,6281
+2022,590785374,5904,6201,Adulte,NON PIE,HC,Médecine,Chirurgie vasculaire,Non spécifique,6408
+2022,590780268,5905,6002,Gériatrie,PIE,HDJ,Peu Invasif,"Parages de plaies, Greffes de peau, des Tissus S/C",Infectiologie,8236
+2022,620100735,6202,6203,Pédiatrie,NON PIE,Séances,Chirurgie,"Chirurgie de la Thyroide, Parathyroide, du Tractus Thyréoglosse, endocrinologie",Neuro. Chronique,8994
+2022,600110175,6002,8001,Néonat.,PIE,HC,Séances,Aff. génito-urinaires avec Acte classant non opératoire et endoscopies,Non spécifique,4475
+2022,590782546,5905,5903,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie de la peau,Infectiologie,4493
+2022,620100099,6203,5901,Gériatrie,PIE,Séances,Obstétrique,Chirurgie Gynécologique,Neuro. Chronique,8661
+2022,020000287,0201,Attractivité,Pédiatrie,NON PIE,HC,Médecine,Dialyse (hors Séances),Non spécifique,1631
+2022,620100651,6202,6202,Néonat.,PIE,HDJ,Peu Invasif,"Diabète, Maladies métaboliques, Endocrinologie (hors complications)",Infectiologie,8605
+2022,590782298,5904,0201,Adulte,NON PIE,Séances,Chirurgie,"Stimulateurs, Défibrillateurs cardiaques",Neuro. Chronique,5956
+2022,600100713,6002,5902,Gériatrie,PIE,HC,Séances,"Aff. médicales des nouveau-nés, prématurés et de la période périnatale",Non spécifique,7974
+2022,590000188,5905,6003,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Commotions cérébrales, Traumatismes crâniens",Infectiologie,3597
+2022,590781571,5901,Imprécis,Néonat.,PIE,Séances,Obstétrique,Appareil génital masculin,Neuro. Chronique,4416
+2022,590008041,5904,5904,Adulte,NON PIE,HC,Médecine,Psychiatrie,Non spécifique,8882
+2022,590781795,5904,0202,Gériatrie,PIE,HDJ,Peu Invasif,"Chir. majeure de l'app. Locomoteur:  hanche, fémur, genou, épaule",Infectiologie,8210
+2022,800009920,8001,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Affections Cardio-vasculaires,Neuro. Chronique,5864
+2022,590006896,5904,6001,Néonat.,PIE,HC,Séances,Accouchements par voie basse,Non spécifique,5215
+2022,800002503,8001,6201,Adulte,NON PIE,HDJ,Nouveau-nés,"Explorations nocturnes, séjours de moins de 2 jours",Infectiologie,6355
+2022,800000093,0201,6002,Gériatrie,PIE,Séances,Obstétrique,"Arthroscopies, Biopsies ostéo-articulaires",Neuro. Chronique,9986
+2022,620101360,5903,6203,Pédiatrie,NON PIE,HC,Médecine,IVG,Non spécifique,3717
+2022,590782553,5905,8001,Néonat.,PIE,HDJ,Peu Invasif,Chirurgie du sein,Infectiologie,3845
+2022,620025346,6202,5903,Adulte,NON PIE,Séances,Chirurgie,Césariennes,Neuro. Chronique,3373
+2022,590781415,5903,5901,Gériatrie,PIE,HC,Séances,"Gynécologie, Sénologie (hors Obstétrique)",Non spécifique,1194
+2022,620006049,5903,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Chir. Digestive majeure : oesophage, estomac, grêle, côlon, rectum",Infectiologie,8108
+2022,800000085,8001,6202,Néonat.,PIE,Séances,Obstétrique,"Suivi thérap. d'affections connues, Allergologie, Rééducation, Convalescence",Neuro. Chronique,5641
+2022,590782652,5905,0201,Adulte,NON PIE,HC,Médecine,"Chir. Viscérale autre : rate, grêle, colon, proctologie, hernies",Non spécifique,2631
+2022,600100754,6001,5902,Gériatrie,PIE,HDJ,Peu Invasif,Uro-Néphrologie médicale (hors Séances),Infectiologie,2867
+2022,590790655,5905,6003,Pédiatrie,NON PIE,Séances,Chirurgie,"Endoscopies bronchiques, avec ou sans anesthésie",Neuro. Chronique,8267
+2022,620103432,8001,Imprécis,Néonat.,PIE,HC,Séances,"Chir. majeure sur le thorax, l'app. respiratoire, interventions sous thoracoscopie",Non spécifique,9516
+2022,020000261,0202,5904,Adulte,NON PIE,HDJ,Nouveau-nés,"Chir. pour Aff. des Org. Hématopoiétiques, Lymphomes, Leucémies, Tumeurs SID",Infectiologie,8186
+2022,620100750,6202,0202,Gériatrie,PIE,Séances,Obstétrique,"Aff. Cardio-vasculaire avec Acte classant non opératoire, ou anesthésie",Neuro. Chronique,7142
+2022,600100648,6002,5905,Pédiatrie,NON PIE,HC,Médecine,Obstétrique autre,Non spécifique,1284
+2022,600101984,6003,6001,Néonat.,PIE,HDJ,Peu Invasif,Traumatismes multiples graves,Infectiologie,4619
+2022,590782421,5905,6201,Adulte,NON PIE,Séances,Chirurgie,Aphérèse,Neuro. Chronique,7141
+2022,590781621,5901,6002,Gériatrie,PIE,HC,Séances,Chimiothérapie (hors séances),Non spécifique,3449
+2022,020000360,0202,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Chirurgie esthétique et de confort,Infectiologie,2058
+2022,020000071,0201,8001,Néonat.,PIE,Séances,Obstétrique,"Brûlures sans acte opératoire, avec anesthésie, en ambulatoire",Neuro. Chronique,5818
+2022,590781662,5904,5903,Adulte,NON PIE,HC,Médecine,"Chir. cardio-thoracique (hors transplant. d'organe), Pontages aorto-coronariens",Non spécifique,5904
+2022,620101337,6201,5901,Gériatrie,PIE,HDJ,Peu Invasif,"Chirurgie des nouveau-nés, prématurés et de la période périnatale",Infectiologie,8001
+2022,590780227,5905,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie pour brûlures,Neuro. Chronique,3168
+2022,590780342,5905,6202,Néonat.,PIE,HC,Séances,Radiothérapie (hors séances),Non spécifique,2555
+2022,590813176,5901,0201,Adulte,NON PIE,HDJ,Nouveau-nés,"Neurologie médicale avec Acte classant non opératoire, ou anesthésie",Infectiologie,2385
+2022,590052056,5901,5902,Gériatrie,PIE,Séances,Obstétrique,"Oxygénothérapie hyperbare, en séances",Neuro. Chronique,4839
+2022,590813382,5903,6003,Pédiatrie,NON PIE,HC,Médecine,Brûlures,Non spécifique,4534
+2022,800015729,8001,Imprécis,Néonat.,PIE,HDJ,Peu Invasif,"Traumatismes, allergies et empoisonnements sans acte opératoire, avec anesthésie, en ambulatoire",Infectiologie,8513
+2022,600018188,6003,5904,Adulte,NON PIE,Séances,Chirurgie,"Douleur chroniques, avec bloc ou infiltration, en ambulatoire",Neuro. Chronique,7344
+2022,800000051,8001,0202,Gériatrie,PIE,HC,Séances,"Greffe de moelle, Auto et Allogreffes de cellules souches",Non spécifique,2567
+2022,020004495,0201,5905,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Douleur et soins palliatifs,Infectiologie,4951
+2022,620101311,6201,6001,Néonat.,PIE,Séances,Obstétrique,Endoscopies digestives et biliaires avec ou sans anesthésie,Neuro. Chronique,7187
+2022,620100487,8001,6201,Adulte,NON PIE,HC,Médecine,Chirurgie Ophtalmologique et greffe de cornée,Non spécifique,7755
+2022,590781951,5905,6002,Gériatrie,PIE,HDJ,Peu Invasif,"Affections et traumatismes de la peau, gelures",Infectiologie,7983
+2022,800009466,8001,6203,Pédiatrie,NON PIE,Séances,Chirurgie,Chimiothérapie pour aff. Non tumorale,Neuro. Chronique,1879
+2022,590788964,5904,8001,Néonat.,PIE,HC,Séances,Neurostimulateurs,Non spécifique,8297
+2022,590001749,5903,5903,Adulte,NON PIE,HDJ,Nouveau-nés,Neurologie médicale,Infectiologie,7371
+2022,020000055,0201,5901,Gériatrie,PIE,Séances,Obstétrique,"Fièvre, Infection, Septicémie, VIH",Neuro. Chronique,9872
+2022,590815056,5903,Attractivité,Pédiatrie,NON PIE,HC,Médecine,Rhumatologie,Non spécifique,2718
+2022,620003350,6202,6202,Néonat.,PIE,HDJ,Peu Invasif,Dialyse,Infectiologie,1691
+2022,020010047,0201,0201,Adulte,NON PIE,Séances,Chirurgie,Traumatologie avec acte classant non opératoire ou anesthésie,Neuro. Chronique,8892
+2022,620105940,6203,5902,Gériatrie,PIE,HC,Séances,Radiothérapie,Non spécifique,7632
+2022,600013999,6003,6003,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Mort-nés, décès et transferts précoces de nouveau-nés",Infectiologie,3047
+2022,590781670,5904,Imprécis,Néonat.,PIE,Séances,Obstétrique,"Maladies immunitaires, du Sang, des Organes hématopoïétiques, Tumeurs SID",Neuro. Chronique,7907
+2022,800000036,8001,5904,Adulte,NON PIE,HC,Médecine,"Médecine inter spécialités, Autres symptômes ou motifs médicaux",Non spécifique,6904
+2022,020000048,0201,0202,Gériatrie,PIE,HDJ,Peu Invasif,"Autres séj. sans acte, avec anesthésie, en ambulatoire (Aff. myéloP., peau, sein...)",Infectiologie,8541
+2022,590806360,5905,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Chimiothérapie pour tumeur,Neuro. Chronique,5893
+2022,590780060,5902,6001,Néonat.,PIE,HC,Séances,Ophtalmologie,Non spécifique,3658
+2022,590784484,5904,6201,Adulte,NON PIE,HDJ,Nouveau-nés,Mise en place d'accès vasculaire,Infectiologie,4988
+2022,800013179,8001,6002,Gériatrie,PIE,Séances,Obstétrique,"Effets nocifs, alcool, toxicologie, allergies",Neuro. Chronique,1910
+2022,590780052,5902,6203,Pédiatrie,NON PIE,HC,Médecine,Hépato-Gastro-Entérologie,Non spécifique,7143
+2022,590782439,5905,8001,Néonat.,PIE,HDJ,Peu Invasif,Traumatologie et ablation de matériel de l'appareil locomoteur,Infectiologie,8665
+2022,590782207,5904,5903,Adulte,NON PIE,Séances,Chirurgie,Transplant. d'organes (hors greffes de moelle & cornée),Neuro. Chronique,3714
+2022,620116046,8001,5901,Gériatrie,PIE,HC,Séances,Transfusion,Non spécifique,1602
+2022,800000077,0201,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Cathétérismes vasculaires,Infectiologie,7430
+2022,020000022,0201,6202,Néonat.,PIE,Séances,Obstétrique,ORL Stomato avec Acte classant non opératoire et endoscopies,Neuro. Chronique,4367
+2022,600100572,6002,0201,Adulte,NON PIE,HC,Médecine,"Chirurgies autres de l'appareil locomoteur, amputations",Non spécifique,5046
+2022,590782645,5905,5902,Gériatrie,PIE,HDJ,Peu Invasif,Chirurgie de l'appareil génital masculin,Infectiologie,7019
+2022,590782256,5904,6003,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie Urologique,Neuro. Chronique,8301
+2022,620100677,6202,Imprécis,Néonat.,PIE,HC,Séances,"ORL, Stomato",Non spécifique,6760
+2022,590049565,5905,5904,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie ORL stomato,Infectiologie,5445
+2022,600100184,6003,0202,Gériatrie,PIE,Séances,Obstétrique,Chir. hépato-biliaire et pancréatique,Neuro. Chronique,1429
+2022,590781811,5904,5905,Pédiatrie,NON PIE,HC,Médecine,Chirurgie inter spécialités,Non spécifique,2581
+2022,620026690,6201,6001,Néonat.,PIE,HDJ,Peu Invasif,"Chirurgie du rachis, Neuro-chirurgie",Infectiologie,6943
+2022,590060455,5905,6201,Adulte,NON PIE,Séances,Chirurgie,"Hépato-Gastro-Entérologie, sans acte opératoire, avec anesthésie",Neuro. Chronique,7482
+2022,800000135,8001,6002,Gériatrie,PIE,HC,Séances,Pneumologie,Non spécifique,6528
+2022,590813747,5904,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Chirurgie vasculaire,Infectiologie,1274
+2022,590817839,5905,8001,Néonat.,PIE,Séances,Obstétrique,"Parages de plaies, Greffes de peau, des Tissus S/C",Neuro. Chronique,1318
+2022,800018491,8001,5903,Adulte,NON PIE,HC,Médecine,"Chirurgie de la Thyroide, Parathyroide, du Tractus Thyréoglosse, endocrinologie",Non spécifique,2762
+2022,590811006,5904,5901,Gériatrie,PIE,HDJ,Peu Invasif,Aff. génito-urinaires avec Acte classant non opératoire et endoscopies,Infectiologie,1722
+2022,590034815,5904,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie de la peau,Neuro. Chronique,9646
+2021,590782165,5904,5904,Adulte,NON PIE,HC,Médecine,Douleur et soins palliatifs,Non spécifique,5697
+2021,600018196,6003,0202,Gériatrie,PIE,HDJ,Peu Invasif,Endoscopies digestives et biliaires avec ou sans anesthésie,Infectiologie,1137
+2021,590780284,5905,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie Ophtalmologique et greffe de cornée,Neuro. Chronique,9477
+2021,590781605,5901,6001,Néonat.,PIE,HC,Séances,"Affections et traumatismes de la peau, gelures",Non spécifique,2429
+2021,590783239,5902,6201,Adulte,NON PIE,HDJ,Nouveau-nés,Chimiothérapie pour aff. Non tumorale,Infectiologie,5634
+2021,590797353,5905,6002,Gériatrie,PIE,Séances,Obstétrique,Neurostimulateurs,Neuro. Chronique,2815
+2021,590780193,5905,6203,Pédiatrie,NON PIE,HC,Médecine,Neurologie médicale,Non spécifique,1221
+2021,800000044,8001,8001,Néonat.,PIE,HDJ,Peu Invasif,"Fièvre, Infection, Septicémie, VIH",Infectiologie,6816
+2021,620100057,6203,5903,Adulte,NON PIE,Séances,Chirurgie,Rhumatologie,Neuro. Chronique,6407
+2021,800000028,8001,5901,Gériatrie,PIE,HC,Séances,Dialyse,Non spécifique,8952
+2021,Hors région,Fuites,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Traumatologie avec acte classant non opératoire ou anesthésie,Infectiologie,9268
+2021,620003376,6202,6202,Néonat.,PIE,Séances,Obstétrique,Radiothérapie,Neuro. Chronique,9862
+2021,020000063,0201,0201,Adulte,NON PIE,HC,Médecine,"Mort-nés, décès et transferts précoces de nouveau-nés",Non spécifique,7153
+2021,600100168,6003,5902,Gériatrie,PIE,HDJ,Peu Invasif,"Maladies immunitaires, du Sang, des Organes hématopoïétiques, Tumeurs SID",Infectiologie,9921
+2021,620103440,6201,6003,Pédiatrie,NON PIE,Séances,Chirurgie,"Médecine inter spécialités, Autres symptômes ou motifs médicaux",Neuro. Chronique,8416
+2021,590816310,5902,Imprécis,Néonat.,PIE,HC,Séances,"Autres séj. sans acte, avec anesthésie, en ambulatoire (Aff. myéloP., peau, sein...)",Non spécifique,8064
+2021,600100861,6002,5904,Adulte,NON PIE,HDJ,Nouveau-nés,Chimiothérapie pour tumeur,Infectiologie,5957
+2021,600010862,6003,0202,Gériatrie,PIE,Séances,Obstétrique,Ophtalmologie,Neuro. Chronique,5845
+2021,620101501,6202,5905,Pédiatrie,NON PIE,HC,Médecine,Mise en place d'accès vasculaire,Non spécifique,7528
+2021,590782215,5904,6001,Néonat.,PIE,HDJ,Peu Invasif,"Effets nocifs, alcool, toxicologie, allergies",Infectiologie,9429
+2021,020000253,0201,6201,Adulte,NON PIE,Séances,Chirurgie,Hépato-Gastro-Entérologie,Neuro. Chronique,9636
+2021,590781803,5904,6002,Gériatrie,PIE,HC,Séances,Traumatologie et ablation de matériel de l'appareil locomoteur,Non spécifique,3530
+2021,590780250,5905,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Transplant. d'organes (hors greffes de moelle & cornée),Infectiologie,8507
+2021,590817458,5905,8001,Néonat.,PIE,Séances,Obstétrique,Transfusion,Neuro. Chronique,3655
+2021,590781902,5905,5903,Adulte,NON PIE,HC,Médecine,Cathétérismes vasculaires,Non spécifique,6743
+2021,600100721,6001,5901,Gériatrie,PIE,HDJ,Peu Invasif,ORL Stomato avec Acte classant non opératoire et endoscopies,Infectiologie,4071
+2021,620000026,8001,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,"Chirurgies autres de l'appareil locomoteur, amputations",Neuro. Chronique,3120
+2021,020004404,0202,6202,Néonat.,PIE,HC,Séances,Chirurgie de l'appareil génital masculin,Non spécifique,8909
+2021,800000069,8001,0201,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie Urologique,Infectiologie,7316
+2021,620100685,6202,5902,Gériatrie,PIE,Séances,Obstétrique,"ORL, Stomato",Neuro. Chronique,1559
+2021,620024208,5903,6003,Pédiatrie,NON PIE,HC,Médecine,Chirurgie ORL stomato,Non spécifique,6887
+2021,590782637,5905,Imprécis,Néonat.,PIE,HDJ,Peu Invasif,Chir. hépato-biliaire et pancréatique,Infectiologie,2325
+2021,590813507,5904,5904,Adulte,NON PIE,Séances,Chirurgie,Chirurgie inter spécialités,Neuro. Chronique,6158
+2021,590780383,5905,0202,Gériatrie,PIE,HC,Séances,"Chirurgie du rachis, Neuro-chirurgie",Non spécifique,2808
+2021,590780094,5902,5905,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Hépato-Gastro-Entérologie, sans acte opératoire, avec anesthésie",Infectiologie,1682
+2021,620118513,6201,6001,Néonat.,PIE,Séances,Obstétrique,Pneumologie,Neuro. Chronique,8914
+2021,590785374,5904,6201,Adulte,NON PIE,HC,Médecine,Chirurgie vasculaire,Non spécifique,5323
+2021,590780268,5905,6002,Gériatrie,PIE,HDJ,Peu Invasif,"Parages de plaies, Greffes de peau, des Tissus S/C",Infectiologie,6311
+2021,620100735,6202,6203,Pédiatrie,NON PIE,Séances,Chirurgie,"Chirurgie de la Thyroide, Parathyroide, du Tractus Thyréoglosse, endocrinologie",Neuro. Chronique,4728
+2021,600110175,6002,8001,Néonat.,PIE,HC,Séances,Aff. génito-urinaires avec Acte classant non opératoire et endoscopies,Non spécifique,9958
+2021,590782546,5905,5903,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie de la peau,Infectiologie,6357
+2021,620100099,6203,5901,Gériatrie,PIE,Séances,Obstétrique,Chirurgie Gynécologique,Neuro. Chronique,8966
+2021,020000287,0201,Attractivité,Pédiatrie,NON PIE,HC,Médecine,Dialyse (hors Séances),Non spécifique,3691
+2021,620100651,6202,6202,Néonat.,PIE,HDJ,Peu Invasif,"Diabète, Maladies métaboliques, Endocrinologie (hors complications)",Infectiologie,3998
+2021,590782298,5904,0201,Adulte,NON PIE,Séances,Chirurgie,"Stimulateurs, Défibrillateurs cardiaques",Neuro. Chronique,4199
+2021,600100713,6002,5902,Gériatrie,PIE,HC,Séances,"Aff. médicales des nouveau-nés, prématurés et de la période périnatale",Non spécifique,5465
+2021,590000188,5905,6003,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Commotions cérébrales, Traumatismes crâniens",Infectiologie,2555
+2021,590781571,5901,Imprécis,Néonat.,PIE,Séances,Obstétrique,Appareil génital masculin,Neuro. Chronique,2026
+2021,590008041,5904,5904,Adulte,NON PIE,HC,Médecine,Psychiatrie,Non spécifique,7468
+2021,590781795,5904,0202,Gériatrie,PIE,HDJ,Peu Invasif,"Chir. majeure de l'app. Locomoteur:  hanche, fémur, genou, épaule",Infectiologie,2224
+2021,800009920,8001,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Affections Cardio-vasculaires,Neuro. Chronique,6832
+2021,590006896,5904,6001,Néonat.,PIE,HC,Séances,Accouchements par voie basse,Non spécifique,3917
+2021,800002503,8001,6201,Adulte,NON PIE,HDJ,Nouveau-nés,"Explorations nocturnes, séjours de moins de 2 jours",Infectiologie,1421
+2021,800000093,0201,6002,Gériatrie,PIE,Séances,Obstétrique,"Arthroscopies, Biopsies ostéo-articulaires",Neuro. Chronique,7218
+2021,620101360,5903,6203,Pédiatrie,NON PIE,HC,Médecine,IVG,Non spécifique,3226
+2021,590782553,5905,8001,Néonat.,PIE,HDJ,Peu Invasif,Chirurgie du sein,Infectiologie,2581
+2021,620025346,6202,5903,Adulte,NON PIE,Séances,Chirurgie,Césariennes,Neuro. Chronique,2357
+2021,590781415,5903,5901,Gériatrie,PIE,HC,Séances,"Gynécologie, Sénologie (hors Obstétrique)",Non spécifique,6570
+2021,620006049,5903,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Chir. Digestive majeure : oesophage, estomac, grêle, côlon, rectum",Infectiologie,2345
+2021,800000085,8001,6202,Néonat.,PIE,Séances,Obstétrique,"Suivi thérap. d'affections connues, Allergologie, Rééducation, Convalescence",Neuro. Chronique,3609
+2021,590782652,5905,0201,Adulte,NON PIE,HC,Médecine,"Chir. Viscérale autre : rate, grêle, colon, proctologie, hernies",Non spécifique,8478
+2021,600100754,6001,5902,Gériatrie,PIE,HDJ,Peu Invasif,Uro-Néphrologie médicale (hors Séances),Infectiologie,4844
+2021,590790655,5905,6003,Pédiatrie,NON PIE,Séances,Chirurgie,"Endoscopies bronchiques, avec ou sans anesthésie",Neuro. Chronique,6755
+2021,620103432,8001,Imprécis,Néonat.,PIE,HC,Séances,"Chir. majeure sur le thorax, l'app. respiratoire, interventions sous thoracoscopie",Non spécifique,5201
+2021,020000261,0202,5904,Adulte,NON PIE,HDJ,Nouveau-nés,"Chir. pour Aff. des Org. Hématopoiétiques, Lymphomes, Leucémies, Tumeurs SID",Infectiologie,9259
+2021,620100750,6202,0202,Gériatrie,PIE,Séances,Obstétrique,"Aff. Cardio-vasculaire avec Acte classant non opératoire, ou anesthésie",Neuro. Chronique,6138
+2021,600100648,6002,5905,Pédiatrie,NON PIE,HC,Médecine,Obstétrique autre,Non spécifique,9451
+2021,600101984,6003,6001,Néonat.,PIE,HDJ,Peu Invasif,Traumatismes multiples graves,Infectiologie,9775
+2021,590782421,5905,6201,Adulte,NON PIE,Séances,Chirurgie,Aphérèse,Neuro. Chronique,5342
+2021,590781621,5901,6002,Gériatrie,PIE,HC,Séances,Chimiothérapie (hors séances),Non spécifique,1673
+2021,020000360,0202,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Chirurgie esthétique et de confort,Infectiologie,4193
+2021,020000071,0201,8001,Néonat.,PIE,Séances,Obstétrique,"Brûlures sans acte opératoire, avec anesthésie, en ambulatoire",Neuro. Chronique,5804
+2021,590781662,5904,5903,Adulte,NON PIE,HC,Médecine,"Chir. cardio-thoracique (hors transplant. d'organe), Pontages aorto-coronariens",Non spécifique,4389
+2021,620101337,6201,5901,Gériatrie,PIE,HDJ,Peu Invasif,"Chirurgie des nouveau-nés, prématurés et de la période périnatale",Infectiologie,6369
+2021,590780227,5905,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie pour brûlures,Neuro. Chronique,6727
+2021,590780342,5905,6202,Néonat.,PIE,HC,Séances,Radiothérapie (hors séances),Non spécifique,6682
+2021,590813176,5901,0201,Adulte,NON PIE,HDJ,Nouveau-nés,"Neurologie médicale avec Acte classant non opératoire, ou anesthésie",Infectiologie,1994
+2021,590052056,5901,5902,Gériatrie,PIE,Séances,Obstétrique,"Oxygénothérapie hyperbare, en séances",Neuro. Chronique,4276
+2021,590813382,5903,6003,Pédiatrie,NON PIE,HC,Médecine,Brûlures,Non spécifique,4909
+2021,800015729,8001,Imprécis,Néonat.,PIE,HDJ,Peu Invasif,"Traumatismes, allergies et empoisonnements sans acte opératoire, avec anesthésie, en ambulatoire",Infectiologie,1340
+2021,600018188,6003,5904,Adulte,NON PIE,Séances,Chirurgie,"Douleur chroniques, avec bloc ou infiltration, en ambulatoire",Neuro. Chronique,9688
+2021,800000051,8001,0202,Gériatrie,PIE,HC,Séances,"Greffe de moelle, Auto et Allogreffes de cellules souches",Non spécifique,5596
+2021,020004495,0201,5905,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Douleur et soins palliatifs,Infectiologie,6955
+2021,620101311,6201,6001,Néonat.,PIE,Séances,Obstétrique,Endoscopies digestives et biliaires avec ou sans anesthésie,Neuro. Chronique,3499
+2021,620100487,8001,6201,Adulte,NON PIE,HC,Médecine,Chirurgie Ophtalmologique et greffe de cornée,Non spécifique,4019
+2021,590781951,5905,6002,Gériatrie,PIE,HDJ,Peu Invasif,"Affections et traumatismes de la peau, gelures",Infectiologie,8515
+2021,800009466,8001,6203,Pédiatrie,NON PIE,Séances,Chirurgie,Chimiothérapie pour aff. Non tumorale,Neuro. Chronique,4065
+2021,590788964,5904,8001,Néonat.,PIE,HC,Séances,Neurostimulateurs,Non spécifique,6908
+2021,590001749,5903,5903,Adulte,NON PIE,HDJ,Nouveau-nés,Neurologie médicale,Infectiologie,2562
+2021,020000055,0201,5901,Gériatrie,PIE,Séances,Obstétrique,"Fièvre, Infection, Septicémie, VIH",Neuro. Chronique,3095
+2021,590815056,5903,Attractivité,Pédiatrie,NON PIE,HC,Médecine,Rhumatologie,Non spécifique,7306
+2021,620003350,6202,6202,Néonat.,PIE,HDJ,Peu Invasif,Dialyse,Infectiologie,3379
+2021,020010047,0201,0201,Adulte,NON PIE,Séances,Chirurgie,Traumatologie avec acte classant non opératoire ou anesthésie,Neuro. Chronique,9582
+2021,620105940,6203,5902,Gériatrie,PIE,HC,Séances,Radiothérapie,Non spécifique,5486
+2021,600013999,6003,6003,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Mort-nés, décès et transferts précoces de nouveau-nés",Infectiologie,8925
+2021,590781670,5904,Imprécis,Néonat.,PIE,Séances,Obstétrique,"Maladies immunitaires, du Sang, des Organes hématopoïétiques, Tumeurs SID",Neuro. Chronique,3359
+2021,800000036,8001,5904,Adulte,NON PIE,HC,Médecine,"Médecine inter spécialités, Autres symptômes ou motifs médicaux",Non spécifique,7694
+2021,020000048,0201,0202,Gériatrie,PIE,HDJ,Peu Invasif,"Autres séj. sans acte, avec anesthésie, en ambulatoire (Aff. myéloP., peau, sein...)",Infectiologie,9049
+2021,590806360,5905,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Chimiothérapie pour tumeur,Neuro. Chronique,5172
+2021,590780060,5902,6001,Néonat.,PIE,HC,Séances,Ophtalmologie,Non spécifique,1641
+2021,590784484,5904,6201,Adulte,NON PIE,HDJ,Nouveau-nés,Mise en place d'accès vasculaire,Infectiologie,5190
+2021,800013179,8001,6002,Gériatrie,PIE,Séances,Obstétrique,"Effets nocifs, alcool, toxicologie, allergies",Neuro. Chronique,1193
+2021,590780052,5902,6203,Pédiatrie,NON PIE,HC,Médecine,Hépato-Gastro-Entérologie,Non spécifique,6589
+2021,590782439,5905,8001,Néonat.,PIE,HDJ,Peu Invasif,Traumatologie et ablation de matériel de l'appareil locomoteur,Infectiologie,9599
+2021,590782207,5904,5903,Adulte,NON PIE,Séances,Chirurgie,Transplant. d'organes (hors greffes de moelle & cornée),Neuro. Chronique,9177
+2021,620116046,8001,5901,Gériatrie,PIE,HC,Séances,Transfusion,Non spécifique,1217
+2021,800000077,0201,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Cathétérismes vasculaires,Infectiologie,7270
+2021,020000022,0201,6202,Néonat.,PIE,Séances,Obstétrique,ORL Stomato avec Acte classant non opératoire et endoscopies,Neuro. Chronique,1382
+2021,600100572,6002,0201,Adulte,NON PIE,HC,Médecine,"Chirurgies autres de l'appareil locomoteur, amputations",Non spécifique,1628
+2021,590782645,5905,5902,Gériatrie,PIE,HDJ,Peu Invasif,Chirurgie de l'appareil génital masculin,Infectiologie,5400
+2021,590782256,5904,6003,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie Urologique,Neuro. Chronique,5358
+2021,620100677,6202,Imprécis,Néonat.,PIE,HC,Séances,"ORL, Stomato",Non spécifique,8222
+2021,590049565,5905,5904,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie ORL stomato,Infectiologie,8358
+2021,600100184,6003,0202,Gériatrie,PIE,Séances,Obstétrique,Chir. hépato-biliaire et pancréatique,Neuro. Chronique,8280
+2021,590781811,5904,5905,Pédiatrie,NON PIE,HC,Médecine,Chirurgie inter spécialités,Non spécifique,6115
+2021,620026690,6201,6001,Néonat.,PIE,HDJ,Peu Invasif,"Chirurgie du rachis, Neuro-chirurgie",Infectiologie,3054
+2021,590060455,5905,6201,Adulte,NON PIE,Séances,Chirurgie,"Hépato-Gastro-Entérologie, sans acte opératoire, avec anesthésie",Neuro. Chronique,4480
+2021,800000135,8001,6002,Gériatrie,PIE,HC,Séances,Pneumologie,Non spécifique,7491
+2021,590813747,5904,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Chirurgie vasculaire,Infectiologie,6850
+2021,590817839,5905,8001,Néonat.,PIE,Séances,Obstétrique,"Parages de plaies, Greffes de peau, des Tissus S/C",Neuro. Chronique,6438
+2021,800018491,8001,5903,Adulte,NON PIE,HC,Médecine,"Chirurgie de la Thyroide, Parathyroide, du Tractus Thyréoglosse, endocrinologie",Non spécifique,9490
+2021,590811006,5904,5901,Gériatrie,PIE,HDJ,Peu Invasif,Aff. génito-urinaires avec Acte classant non opératoire et endoscopies,Infectiologie,6361
+2021,590034815,5904,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie de la peau,Neuro. Chronique,8588
+2020,590782165,5904,5904,Adulte,NON PIE,HC,Médecine,Douleur et soins palliatifs,Non spécifique,1725
+2020,600018196,6003,0202,Gériatrie,PIE,HDJ,Peu Invasif,Endoscopies digestives et biliaires avec ou sans anesthésie,Infectiologie,9518
+2020,590780284,5905,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie Ophtalmologique et greffe de cornée,Neuro. Chronique,6240
+2020,590781605,5901,6001,Néonat.,PIE,HC,Séances,"Affections et traumatismes de la peau, gelures",Non spécifique,1226
+2020,590783239,5902,6201,Adulte,NON PIE,HDJ,Nouveau-nés,Chimiothérapie pour aff. Non tumorale,Infectiologie,5478
+2020,590797353,5905,6002,Gériatrie,PIE,Séances,Obstétrique,Neurostimulateurs,Neuro. Chronique,4350
+2020,590780193,5905,6203,Pédiatrie,NON PIE,HC,Médecine,Neurologie médicale,Non spécifique,3064
+2020,800000044,8001,8001,Néonat.,PIE,HDJ,Peu Invasif,"Fièvre, Infection, Septicémie, VIH",Infectiologie,8369
+2020,620100057,6203,5903,Adulte,NON PIE,Séances,Chirurgie,Rhumatologie,Neuro. Chronique,5719
+2020,800000028,8001,5901,Gériatrie,PIE,HC,Séances,Dialyse,Non spécifique,6953
+2020,Hors région,Fuites,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Traumatologie avec acte classant non opératoire ou anesthésie,Infectiologie,6581
+2020,620003376,6202,6202,Néonat.,PIE,Séances,Obstétrique,Radiothérapie,Neuro. Chronique,8343
+2020,020000063,0201,0201,Adulte,NON PIE,HC,Médecine,"Mort-nés, décès et transferts précoces de nouveau-nés",Non spécifique,2963
+2020,600100168,6003,5902,Gériatrie,PIE,HDJ,Peu Invasif,"Maladies immunitaires, du Sang, des Organes hématopoïétiques, Tumeurs SID",Infectiologie,6479
+2020,620103440,6201,6003,Pédiatrie,NON PIE,Séances,Chirurgie,"Médecine inter spécialités, Autres symptômes ou motifs médicaux",Neuro. Chronique,7413
+2020,590816310,5902,Imprécis,Néonat.,PIE,HC,Séances,"Autres séj. sans acte, avec anesthésie, en ambulatoire (Aff. myéloP., peau, sein...)",Non spécifique,3441
+2020,600100861,6002,5904,Adulte,NON PIE,HDJ,Nouveau-nés,Chimiothérapie pour tumeur,Infectiologie,9700
+2020,600010862,6003,0202,Gériatrie,PIE,Séances,Obstétrique,Ophtalmologie,Neuro. Chronique,1675
+2020,620101501,6202,5905,Pédiatrie,NON PIE,HC,Médecine,Mise en place d'accès vasculaire,Non spécifique,3069
+2020,590782215,5904,6001,Néonat.,PIE,HDJ,Peu Invasif,"Effets nocifs, alcool, toxicologie, allergies",Infectiologie,6475
+2020,020000253,0201,6201,Adulte,NON PIE,Séances,Chirurgie,Hépato-Gastro-Entérologie,Neuro. Chronique,5737
+2020,590781803,5904,6002,Gériatrie,PIE,HC,Séances,Traumatologie et ablation de matériel de l'appareil locomoteur,Non spécifique,6586
+2020,590780250,5905,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Transplant. d'organes (hors greffes de moelle & cornée),Infectiologie,4462
+2020,590817458,5905,8001,Néonat.,PIE,Séances,Obstétrique,Transfusion,Neuro. Chronique,6312
+2020,590781902,5905,5903,Adulte,NON PIE,HC,Médecine,Cathétérismes vasculaires,Non spécifique,3255
+2020,600100721,6001,5901,Gériatrie,PIE,HDJ,Peu Invasif,ORL Stomato avec Acte classant non opératoire et endoscopies,Infectiologie,9492
+2020,620000026,8001,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,"Chirurgies autres de l'appareil locomoteur, amputations",Neuro. Chronique,4674
+2020,020004404,0202,6202,Néonat.,PIE,HC,Séances,Chirurgie de l'appareil génital masculin,Non spécifique,1852
+2020,800000069,8001,0201,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie Urologique,Infectiologie,8998
+2020,620100685,6202,5902,Gériatrie,PIE,Séances,Obstétrique,"ORL, Stomato",Neuro. Chronique,6414
+2020,620024208,5903,6003,Pédiatrie,NON PIE,HC,Médecine,Chirurgie ORL stomato,Non spécifique,5739
+2020,590782637,5905,Imprécis,Néonat.,PIE,HDJ,Peu Invasif,Chir. hépato-biliaire et pancréatique,Infectiologie,9210
+2020,590813507,5904,5904,Adulte,NON PIE,Séances,Chirurgie,Chirurgie inter spécialités,Neuro. Chronique,6198
+2020,590780383,5905,0202,Gériatrie,PIE,HC,Séances,"Chirurgie du rachis, Neuro-chirurgie",Non spécifique,3009
+2020,590780094,5902,5905,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Hépato-Gastro-Entérologie, sans acte opératoire, avec anesthésie",Infectiologie,4394
+2020,620118513,6201,6001,Néonat.,PIE,Séances,Obstétrique,Pneumologie,Neuro. Chronique,3510
+2020,590785374,5904,6201,Adulte,NON PIE,HC,Médecine,Chirurgie vasculaire,Non spécifique,6181
+2020,590780268,5905,6002,Gériatrie,PIE,HDJ,Peu Invasif,"Parages de plaies, Greffes de peau, des Tissus S/C",Infectiologie,5550
+2020,620100735,6202,6203,Pédiatrie,NON PIE,Séances,Chirurgie,"Chirurgie de la Thyroide, Parathyroide, du Tractus Thyréoglosse, endocrinologie",Neuro. Chronique,3459
+2020,600110175,6002,8001,Néonat.,PIE,HC,Séances,Aff. génito-urinaires avec Acte classant non opératoire et endoscopies,Non spécifique,9805
+2020,590782546,5905,5903,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie de la peau,Infectiologie,6012
+2020,620100099,6203,5901,Gériatrie,PIE,Séances,Obstétrique,Chirurgie Gynécologique,Neuro. Chronique,7481
+2020,020000287,0201,Attractivité,Pédiatrie,NON PIE,HC,Médecine,Dialyse (hors Séances),Non spécifique,5596
+2020,620100651,6202,6202,Néonat.,PIE,HDJ,Peu Invasif,"Diabète, Maladies métaboliques, Endocrinologie (hors complications)",Infectiologie,2442
+2020,590782298,5904,0201,Adulte,NON PIE,Séances,Chirurgie,"Stimulateurs, Défibrillateurs cardiaques",Neuro. Chronique,1536
+2020,600100713,6002,5902,Gériatrie,PIE,HC,Séances,"Aff. médicales des nouveau-nés, prématurés et de la période périnatale",Non spécifique,4997
+2020,590000188,5905,6003,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Commotions cérébrales, Traumatismes crâniens",Infectiologie,2766
+2020,590781571,5901,Imprécis,Néonat.,PIE,Séances,Obstétrique,Appareil génital masculin,Neuro. Chronique,8601
+2020,590008041,5904,5904,Adulte,NON PIE,HC,Médecine,Psychiatrie,Non spécifique,4107
+2020,590781795,5904,0202,Gériatrie,PIE,HDJ,Peu Invasif,"Chir. majeure de l'app. Locomoteur:  hanche, fémur, genou, épaule",Infectiologie,8135
+2020,800009920,8001,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Affections Cardio-vasculaires,Neuro. Chronique,9421
+2020,590006896,5904,6001,Néonat.,PIE,HC,Séances,Accouchements par voie basse,Non spécifique,8035
+2020,800002503,8001,6201,Adulte,NON PIE,HDJ,Nouveau-nés,"Explorations nocturnes, séjours de moins de 2 jours",Infectiologie,7680
+2020,800000093,0201,6002,Gériatrie,PIE,Séances,Obstétrique,"Arthroscopies, Biopsies ostéo-articulaires",Neuro. Chronique,2697
+2020,620101360,5903,6203,Pédiatrie,NON PIE,HC,Médecine,IVG,Non spécifique,7289
+2020,590782553,5905,8001,Néonat.,PIE,HDJ,Peu Invasif,Chirurgie du sein,Infectiologie,4129
+2020,620025346,6202,5903,Adulte,NON PIE,Séances,Chirurgie,Césariennes,Neuro. Chronique,4578
+2020,590781415,5903,5901,Gériatrie,PIE,HC,Séances,"Gynécologie, Sénologie (hors Obstétrique)",Non spécifique,6355
+2020,620006049,5903,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Chir. Digestive majeure : oesophage, estomac, grêle, côlon, rectum",Infectiologie,3677
+2020,800000085,8001,6202,Néonat.,PIE,Séances,Obstétrique,"Suivi thérap. d'affections connues, Allergologie, Rééducation, Convalescence",Neuro. Chronique,3615
+2020,590782652,5905,0201,Adulte,NON PIE,HC,Médecine,"Chir. Viscérale autre : rate, grêle, colon, proctologie, hernies",Non spécifique,9248
+2020,600100754,6001,5902,Gériatrie,PIE,HDJ,Peu Invasif,Uro-Néphrologie médicale (hors Séances),Infectiologie,6653
+2020,590790655,5905,6003,Pédiatrie,NON PIE,Séances,Chirurgie,"Endoscopies bronchiques, avec ou sans anesthésie",Neuro. Chronique,1292
+2020,620103432,8001,Imprécis,Néonat.,PIE,HC,Séances,"Chir. majeure sur le thorax, l'app. respiratoire, interventions sous thoracoscopie",Non spécifique,9296
+2020,020000261,0202,5904,Adulte,NON PIE,HDJ,Nouveau-nés,"Chir. pour Aff. des Org. Hématopoiétiques, Lymphomes, Leucémies, Tumeurs SID",Infectiologie,8164
+2020,620100750,6202,0202,Gériatrie,PIE,Séances,Obstétrique,"Aff. Cardio-vasculaire avec Acte classant non opératoire, ou anesthésie",Neuro. Chronique,3992
+2020,600100648,6002,5905,Pédiatrie,NON PIE,HC,Médecine,Obstétrique autre,Non spécifique,8516
+2020,600101984,6003,6001,Néonat.,PIE,HDJ,Peu Invasif,Traumatismes multiples graves,Infectiologie,3574
+2020,590782421,5905,6201,Adulte,NON PIE,Séances,Chirurgie,Aphérèse,Neuro. Chronique,4437
+2020,590781621,5901,6002,Gériatrie,PIE,HC,Séances,Chimiothérapie (hors séances),Non spécifique,5526
+2020,020000360,0202,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Chirurgie esthétique et de confort,Infectiologie,8625
+2020,020000071,0201,8001,Néonat.,PIE,Séances,Obstétrique,"Brûlures sans acte opératoire, avec anesthésie, en ambulatoire",Neuro. Chronique,1012
+2020,590781662,5904,5903,Adulte,NON PIE,HC,Médecine,"Chir. cardio-thoracique (hors transplant. d'organe), Pontages aorto-coronariens",Non spécifique,7799
+2020,620101337,6201,5901,Gériatrie,PIE,HDJ,Peu Invasif,"Chirurgie des nouveau-nés, prématurés et de la période périnatale",Infectiologie,3902
+2020,590780227,5905,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie pour brûlures,Neuro. Chronique,7414
+2020,590780342,5905,6202,Néonat.,PIE,HC,Séances,Radiothérapie (hors séances),Non spécifique,6557
+2020,590813176,5901,0201,Adulte,NON PIE,HDJ,Nouveau-nés,"Neurologie médicale avec Acte classant non opératoire, ou anesthésie",Infectiologie,6063
+2020,590052056,5901,5902,Gériatrie,PIE,Séances,Obstétrique,"Oxygénothérapie hyperbare, en séances",Neuro. Chronique,6857
+2020,590813382,5903,6003,Pédiatrie,NON PIE,HC,Médecine,Brûlures,Non spécifique,3728
+2020,800015729,8001,Imprécis,Néonat.,PIE,HDJ,Peu Invasif,"Traumatismes, allergies et empoisonnements sans acte opératoire, avec anesthésie, en ambulatoire",Infectiologie,8373
+2020,600018188,6003,5904,Adulte,NON PIE,Séances,Chirurgie,"Douleur chroniques, avec bloc ou infiltration, en ambulatoire",Neuro. Chronique,1654
+2020,800000051,8001,0202,Gériatrie,PIE,HC,Séances,"Greffe de moelle, Auto et Allogreffes de cellules souches",Non spécifique,4406
+2020,020004495,0201,5905,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Douleur et soins palliatifs,Infectiologie,2099
+2020,620101311,6201,6001,Néonat.,PIE,Séances,Obstétrique,Endoscopies digestives et biliaires avec ou sans anesthésie,Neuro. Chronique,9268
+2020,620100487,8001,6201,Adulte,NON PIE,HC,Médecine,Chirurgie Ophtalmologique et greffe de cornée,Non spécifique,2688
+2020,590781951,5905,6002,Gériatrie,PIE,HDJ,Peu Invasif,"Affections et traumatismes de la peau, gelures",Infectiologie,2791
+2020,800009466,8001,6203,Pédiatrie,NON PIE,Séances,Chirurgie,Chimiothérapie pour aff. Non tumorale,Neuro. Chronique,4830
+2020,590788964,5904,8001,Néonat.,PIE,HC,Séances,Neurostimulateurs,Non spécifique,3462
+2020,590001749,5903,5903,Adulte,NON PIE,HDJ,Nouveau-nés,Neurologie médicale,Infectiologie,7111
+2020,020000055,0201,5901,Gériatrie,PIE,Séances,Obstétrique,"Fièvre, Infection, Septicémie, VIH",Neuro. Chronique,8211
+2020,590815056,5903,Attractivité,Pédiatrie,NON PIE,HC,Médecine,Rhumatologie,Non spécifique,8884
+2020,620003350,6202,6202,Néonat.,PIE,HDJ,Peu Invasif,Dialyse,Infectiologie,8503
+2020,020010047,0201,0201,Adulte,NON PIE,Séances,Chirurgie,Traumatologie avec acte classant non opératoire ou anesthésie,Neuro. Chronique,4709
+2020,620105940,6203,5902,Gériatrie,PIE,HC,Séances,Radiothérapie,Non spécifique,6860
+2020,600013999,6003,6003,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Mort-nés, décès et transferts précoces de nouveau-nés",Infectiologie,5154
+2020,590781670,5904,Imprécis,Néonat.,PIE,Séances,Obstétrique,"Maladies immunitaires, du Sang, des Organes hématopoïétiques, Tumeurs SID",Neuro. Chronique,6818
+2020,800000036,8001,5904,Adulte,NON PIE,HC,Médecine,"Médecine inter spécialités, Autres symptômes ou motifs médicaux",Non spécifique,7779
+2020,020000048,0201,0202,Gériatrie,PIE,HDJ,Peu Invasif,"Autres séj. sans acte, avec anesthésie, en ambulatoire (Aff. myéloP., peau, sein...)",Infectiologie,7152
+2020,590806360,5905,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Chimiothérapie pour tumeur,Neuro. Chronique,9359
+2020,590780060,5902,6001,Néonat.,PIE,HC,Séances,Ophtalmologie,Non spécifique,1061
+2020,590784484,5904,6201,Adulte,NON PIE,HDJ,Nouveau-nés,Mise en place d'accès vasculaire,Infectiologie,7563
+2020,800013179,8001,6002,Gériatrie,PIE,Séances,Obstétrique,"Effets nocifs, alcool, toxicologie, allergies",Neuro. Chronique,7899
+2020,590780052,5902,6203,Pédiatrie,NON PIE,HC,Médecine,Hépato-Gastro-Entérologie,Non spécifique,2835
+2020,590782439,5905,8001,Néonat.,PIE,HDJ,Peu Invasif,Traumatologie et ablation de matériel de l'appareil locomoteur,Infectiologie,3445
+2020,590782207,5904,5903,Adulte,NON PIE,Séances,Chirurgie,Transplant. d'organes (hors greffes de moelle & cornée),Neuro. Chronique,5294
+2020,620116046,8001,5901,Gériatrie,PIE,HC,Séances,Transfusion,Non spécifique,3725
+2020,800000077,0201,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Cathétérismes vasculaires,Infectiologie,5729
+2020,020000022,0201,6202,Néonat.,PIE,Séances,Obstétrique,ORL Stomato avec Acte classant non opératoire et endoscopies,Neuro. Chronique,1498
+2020,600100572,6002,0201,Adulte,NON PIE,HC,Médecine,"Chirurgies autres de l'appareil locomoteur, amputations",Non spécifique,4001
+2020,590782645,5905,5902,Gériatrie,PIE,HDJ,Peu Invasif,Chirurgie de l'appareil génital masculin,Infectiologie,6604
+2020,590782256,5904,6003,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie Urologique,Neuro. Chronique,8647
+2020,620100677,6202,Imprécis,Néonat.,PIE,HC,Séances,"ORL, Stomato",Non spécifique,1669
+2020,590049565,5905,5904,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie ORL stomato,Infectiologie,5176
+2020,600100184,6003,0202,Gériatrie,PIE,Séances,Obstétrique,Chir. hépato-biliaire et pancréatique,Neuro. Chronique,3269
+2020,590781811,5904,5905,Pédiatrie,NON PIE,HC,Médecine,Chirurgie inter spécialités,Non spécifique,1462
+2020,620026690,6201,6001,Néonat.,PIE,HDJ,Peu Invasif,"Chirurgie du rachis, Neuro-chirurgie",Infectiologie,9624
+2020,590060455,5905,6201,Adulte,NON PIE,Séances,Chirurgie,"Hépato-Gastro-Entérologie, sans acte opératoire, avec anesthésie",Neuro. Chronique,9153
+2020,800000135,8001,6002,Gériatrie,PIE,HC,Séances,Pneumologie,Non spécifique,7769
+2020,590813747,5904,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Chirurgie vasculaire,Infectiologie,5321
+2020,590817839,5905,8001,Néonat.,PIE,Séances,Obstétrique,"Parages de plaies, Greffes de peau, des Tissus S/C",Neuro. Chronique,4022
+2020,800018491,8001,5903,Adulte,NON PIE,HC,Médecine,"Chirurgie de la Thyroide, Parathyroide, du Tractus Thyréoglosse, endocrinologie",Non spécifique,8445
+2020,590811006,5904,5901,Gériatrie,PIE,HDJ,Peu Invasif,Aff. génito-urinaires avec Acte classant non opératoire et endoscopies,Infectiologie,5401
+2020,590034815,5904,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie de la peau,Neuro. Chronique,8913
+2019,590782165,5904,5904,Adulte,NON PIE,HC,Médecine,Douleur et soins palliatifs,Non spécifique,4093
+2019,600018196,6003,0202,Gériatrie,PIE,HDJ,Peu Invasif,Endoscopies digestives et biliaires avec ou sans anesthésie,Infectiologie,1109
+2019,590780284,5905,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie Ophtalmologique et greffe de cornée,Neuro. Chronique,8955
+2019,590781605,5901,6001,Néonat.,PIE,HC,Séances,"Affections et traumatismes de la peau, gelures",Non spécifique,8026
+2019,590783239,5902,6201,Adulte,NON PIE,HDJ,Nouveau-nés,Chimiothérapie pour aff. Non tumorale,Infectiologie,7459
+2019,590797353,5905,6002,Gériatrie,PIE,Séances,Obstétrique,Neurostimulateurs,Neuro. Chronique,3684
+2019,590780193,5905,6203,Pédiatrie,NON PIE,HC,Médecine,Neurologie médicale,Non spécifique,2843
+2019,800000044,8001,8001,Néonat.,PIE,HDJ,Peu Invasif,"Fièvre, Infection, Septicémie, VIH",Infectiologie,9336
+2019,620100057,6203,5903,Adulte,NON PIE,Séances,Chirurgie,Rhumatologie,Neuro. Chronique,1347
+2019,800000028,8001,5901,Gériatrie,PIE,HC,Séances,Dialyse,Non spécifique,2129
+2019,Hors région,Fuites,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Traumatologie avec acte classant non opératoire ou anesthésie,Infectiologie,1081
+2019,620003376,6202,6202,Néonat.,PIE,Séances,Obstétrique,Radiothérapie,Neuro. Chronique,9883
+2019,020000063,0201,0201,Adulte,NON PIE,HC,Médecine,"Mort-nés, décès et transferts précoces de nouveau-nés",Non spécifique,3350
+2019,600100168,6003,5902,Gériatrie,PIE,HDJ,Peu Invasif,"Maladies immunitaires, du Sang, des Organes hématopoïétiques, Tumeurs SID",Infectiologie,4375
+2019,620103440,6201,6003,Pédiatrie,NON PIE,Séances,Chirurgie,"Médecine inter spécialités, Autres symptômes ou motifs médicaux",Neuro. Chronique,9826
+2019,590816310,5902,Imprécis,Néonat.,PIE,HC,Séances,"Autres séj. sans acte, avec anesthésie, en ambulatoire (Aff. myéloP., peau, sein...)",Non spécifique,6802
+2019,600100861,6002,5904,Adulte,NON PIE,HDJ,Nouveau-nés,Chimiothérapie pour tumeur,Infectiologie,2449
+2019,600010862,6003,0202,Gériatrie,PIE,Séances,Obstétrique,Ophtalmologie,Neuro. Chronique,1390
+2019,620101501,6202,5905,Pédiatrie,NON PIE,HC,Médecine,Mise en place d'accès vasculaire,Non spécifique,4096
+2019,590782215,5904,6001,Néonat.,PIE,HDJ,Peu Invasif,"Effets nocifs, alcool, toxicologie, allergies",Infectiologie,3168
+2019,020000253,0201,6201,Adulte,NON PIE,Séances,Chirurgie,Hépato-Gastro-Entérologie,Neuro. Chronique,1506
+2019,590781803,5904,6002,Gériatrie,PIE,HC,Séances,Traumatologie et ablation de matériel de l'appareil locomoteur,Non spécifique,9250
+2019,590780250,5905,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Transplant. d'organes (hors greffes de moelle & cornée),Infectiologie,1227
+2019,590817458,5905,8001,Néonat.,PIE,Séances,Obstétrique,Transfusion,Neuro. Chronique,9628
+2019,590781902,5905,5903,Adulte,NON PIE,HC,Médecine,Cathétérismes vasculaires,Non spécifique,2883
+2019,600100721,6001,5901,Gériatrie,PIE,HDJ,Peu Invasif,ORL Stomato avec Acte classant non opératoire et endoscopies,Infectiologie,6681
+2019,620000026,8001,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,"Chirurgies autres de l'appareil locomoteur, amputations",Neuro. Chronique,8082
+2019,020004404,0202,6202,Néonat.,PIE,HC,Séances,Chirurgie de l'appareil génital masculin,Non spécifique,4941
+2019,800000069,8001,0201,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie Urologique,Infectiologie,5925
+2019,620100685,6202,5902,Gériatrie,PIE,Séances,Obstétrique,"ORL, Stomato",Neuro. Chronique,5766
+2019,620024208,5903,6003,Pédiatrie,NON PIE,HC,Médecine,Chirurgie ORL stomato,Non spécifique,6389
+2019,590782637,5905,Imprécis,Néonat.,PIE,HDJ,Peu Invasif,Chir. hépato-biliaire et pancréatique,Infectiologie,1774
+2019,590813507,5904,5904,Adulte,NON PIE,Séances,Chirurgie,Chirurgie inter spécialités,Neuro. Chronique,6792
+2019,590780383,5905,0202,Gériatrie,PIE,HC,Séances,"Chirurgie du rachis, Neuro-chirurgie",Non spécifique,5886
+2019,590780094,5902,5905,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Hépato-Gastro-Entérologie, sans acte opératoire, avec anesthésie",Infectiologie,8973
+2019,620118513,6201,6001,Néonat.,PIE,Séances,Obstétrique,Pneumologie,Neuro. Chronique,8044
+2019,590785374,5904,6201,Adulte,NON PIE,HC,Médecine,Chirurgie vasculaire,Non spécifique,6339
+2019,590780268,5905,6002,Gériatrie,PIE,HDJ,Peu Invasif,"Parages de plaies, Greffes de peau, des Tissus S/C",Infectiologie,9685
+2019,620100735,6202,6203,Pédiatrie,NON PIE,Séances,Chirurgie,"Chirurgie de la Thyroide, Parathyroide, du Tractus Thyréoglosse, endocrinologie",Neuro. Chronique,5773
+2019,600110175,6002,8001,Néonat.,PIE,HC,Séances,Aff. génito-urinaires avec Acte classant non opératoire et endoscopies,Non spécifique,4044
+2019,590782546,5905,5903,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie de la peau,Infectiologie,3256
+2019,620100099,6203,5901,Gériatrie,PIE,Séances,Obstétrique,Chirurgie Gynécologique,Neuro. Chronique,3975
+2019,020000287,0201,Attractivité,Pédiatrie,NON PIE,HC,Médecine,Dialyse (hors Séances),Non spécifique,2294
+2019,620100651,6202,6202,Néonat.,PIE,HDJ,Peu Invasif,"Diabète, Maladies métaboliques, Endocrinologie (hors complications)",Infectiologie,3915
+2019,590782298,5904,0201,Adulte,NON PIE,Séances,Chirurgie,"Stimulateurs, Défibrillateurs cardiaques",Neuro. Chronique,8009
+2019,600100713,6002,5902,Gériatrie,PIE,HC,Séances,"Aff. médicales des nouveau-nés, prématurés et de la période périnatale",Non spécifique,4222
+2019,590000188,5905,6003,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Commotions cérébrales, Traumatismes crâniens",Infectiologie,7117
+2019,590781571,5901,Imprécis,Néonat.,PIE,Séances,Obstétrique,Appareil génital masculin,Neuro. Chronique,4520
+2019,590008041,5904,5904,Adulte,NON PIE,HC,Médecine,Psychiatrie,Non spécifique,4345
+2019,590781795,5904,0202,Gériatrie,PIE,HDJ,Peu Invasif,"Chir. majeure de l'app. Locomoteur:  hanche, fémur, genou, épaule",Infectiologie,9417
+2019,800009920,8001,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Affections Cardio-vasculaires,Neuro. Chronique,8535
+2019,590006896,5904,6001,Néonat.,PIE,HC,Séances,Accouchements par voie basse,Non spécifique,6015
+2019,800002503,8001,6201,Adulte,NON PIE,HDJ,Nouveau-nés,"Explorations nocturnes, séjours de moins de 2 jours",Infectiologie,8488
+2019,800000093,0201,6002,Gériatrie,PIE,Séances,Obstétrique,"Arthroscopies, Biopsies ostéo-articulaires",Neuro. Chronique,3797
+2019,620101360,5903,6203,Pédiatrie,NON PIE,HC,Médecine,IVG,Non spécifique,9406
+2019,590782553,5905,8001,Néonat.,PIE,HDJ,Peu Invasif,Chirurgie du sein,Infectiologie,9451
+2019,620025346,6202,5903,Adulte,NON PIE,Séances,Chirurgie,Césariennes,Neuro. Chronique,6416
+2019,590781415,5903,5901,Gériatrie,PIE,HC,Séances,"Gynécologie, Sénologie (hors Obstétrique)",Non spécifique,8478
+2019,620006049,5903,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Chir. Digestive majeure : oesophage, estomac, grêle, côlon, rectum",Infectiologie,2289
+2019,800000085,8001,6202,Néonat.,PIE,Séances,Obstétrique,"Suivi thérap. d'affections connues, Allergologie, Rééducation, Convalescence",Neuro. Chronique,3392
+2019,590782652,5905,0201,Adulte,NON PIE,HC,Médecine,"Chir. Viscérale autre : rate, grêle, colon, proctologie, hernies",Non spécifique,4809
+2019,600100754,6001,5902,Gériatrie,PIE,HDJ,Peu Invasif,Uro-Néphrologie médicale (hors Séances),Infectiologie,1462
+2019,590790655,5905,6003,Pédiatrie,NON PIE,Séances,Chirurgie,"Endoscopies bronchiques, avec ou sans anesthésie",Neuro. Chronique,3994
+2019,620103432,8001,Imprécis,Néonat.,PIE,HC,Séances,"Chir. majeure sur le thorax, l'app. respiratoire, interventions sous thoracoscopie",Non spécifique,2523
+2019,020000261,0202,5904,Adulte,NON PIE,HDJ,Nouveau-nés,"Chir. pour Aff. des Org. Hématopoiétiques, Lymphomes, Leucémies, Tumeurs SID",Infectiologie,4650
+2019,620100750,6202,0202,Gériatrie,PIE,Séances,Obstétrique,"Aff. Cardio-vasculaire avec Acte classant non opératoire, ou anesthésie",Neuro. Chronique,8969
+2019,600100648,6002,5905,Pédiatrie,NON PIE,HC,Médecine,Obstétrique autre,Non spécifique,3253
+2019,600101984,6003,6001,Néonat.,PIE,HDJ,Peu Invasif,Traumatismes multiples graves,Infectiologie,3527
+2019,590782421,5905,6201,Adulte,NON PIE,Séances,Chirurgie,Aphérèse,Neuro. Chronique,8267
+2019,590781621,5901,6002,Gériatrie,PIE,HC,Séances,Chimiothérapie (hors séances),Non spécifique,6510
+2019,020000360,0202,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Chirurgie esthétique et de confort,Infectiologie,2040
+2019,020000071,0201,8001,Néonat.,PIE,Séances,Obstétrique,"Brûlures sans acte opératoire, avec anesthésie, en ambulatoire",Neuro. Chronique,8389
+2019,590781662,5904,5903,Adulte,NON PIE,HC,Médecine,"Chir. cardio-thoracique (hors transplant. d'organe), Pontages aorto-coronariens",Non spécifique,5098
+2019,620101337,6201,5901,Gériatrie,PIE,HDJ,Peu Invasif,"Chirurgie des nouveau-nés, prématurés et de la période périnatale",Infectiologie,8405
+2019,590780227,5905,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie pour brûlures,Neuro. Chronique,2855
+2019,590780342,5905,6202,Néonat.,PIE,HC,Séances,Radiothérapie (hors séances),Non spécifique,9710
+2019,590813176,5901,0201,Adulte,NON PIE,HDJ,Nouveau-nés,"Neurologie médicale avec Acte classant non opératoire, ou anesthésie",Infectiologie,1747
+2019,590052056,5901,5902,Gériatrie,PIE,Séances,Obstétrique,"Oxygénothérapie hyperbare, en séances",Neuro. Chronique,3930
+2019,590813382,5903,6003,Pédiatrie,NON PIE,HC,Médecine,Brûlures,Non spécifique,6730
+2019,800015729,8001,Imprécis,Néonat.,PIE,HDJ,Peu Invasif,"Traumatismes, allergies et empoisonnements sans acte opératoire, avec anesthésie, en ambulatoire",Infectiologie,8021
+2019,600018188,6003,5904,Adulte,NON PIE,Séances,Chirurgie,"Douleur chroniques, avec bloc ou infiltration, en ambulatoire",Neuro. Chronique,5019
+2019,800000051,8001,0202,Gériatrie,PIE,HC,Séances,"Greffe de moelle, Auto et Allogreffes de cellules souches",Non spécifique,2118
+2019,020004495,0201,5905,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Douleur et soins palliatifs,Infectiologie,6014
+2019,620101311,6201,6001,Néonat.,PIE,Séances,Obstétrique,Endoscopies digestives et biliaires avec ou sans anesthésie,Neuro. Chronique,8586
+2019,620100487,8001,6201,Adulte,NON PIE,HC,Médecine,Chirurgie Ophtalmologique et greffe de cornée,Non spécifique,9651
+2019,590781951,5905,6002,Gériatrie,PIE,HDJ,Peu Invasif,"Affections et traumatismes de la peau, gelures",Infectiologie,9361
+2019,800009466,8001,6203,Pédiatrie,NON PIE,Séances,Chirurgie,Chimiothérapie pour aff. Non tumorale,Neuro. Chronique,8631
+2019,590788964,5904,8001,Néonat.,PIE,HC,Séances,Neurostimulateurs,Non spécifique,1063
+2019,590001749,5903,5903,Adulte,NON PIE,HDJ,Nouveau-nés,Neurologie médicale,Infectiologie,9975
+2019,020000055,0201,5901,Gériatrie,PIE,Séances,Obstétrique,"Fièvre, Infection, Septicémie, VIH",Neuro. Chronique,6307
+2019,590815056,5903,Attractivité,Pédiatrie,NON PIE,HC,Médecine,Rhumatologie,Non spécifique,1593
+2019,620003350,6202,6202,Néonat.,PIE,HDJ,Peu Invasif,Dialyse,Infectiologie,2234
+2019,020010047,0201,0201,Adulte,NON PIE,Séances,Chirurgie,Traumatologie avec acte classant non opératoire ou anesthésie,Neuro. Chronique,7342
+2019,620105940,6203,5902,Gériatrie,PIE,HC,Séances,Radiothérapie,Non spécifique,9943
+2019,600013999,6003,6003,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Mort-nés, décès et transferts précoces de nouveau-nés",Infectiologie,9842
+2019,590781670,5904,Imprécis,Néonat.,PIE,Séances,Obstétrique,"Maladies immunitaires, du Sang, des Organes hématopoïétiques, Tumeurs SID",Neuro. Chronique,6710
+2019,800000036,8001,5904,Adulte,NON PIE,HC,Médecine,"Médecine inter spécialités, Autres symptômes ou motifs médicaux",Non spécifique,6863
+2019,020000048,0201,0202,Gériatrie,PIE,HDJ,Peu Invasif,"Autres séj. sans acte, avec anesthésie, en ambulatoire (Aff. myéloP., peau, sein...)",Infectiologie,3161
+2019,590806360,5905,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Chimiothérapie pour tumeur,Neuro. Chronique,5706
+2019,590780060,5902,6001,Néonat.,PIE,HC,Séances,Ophtalmologie,Non spécifique,8391
+2019,590784484,5904,6201,Adulte,NON PIE,HDJ,Nouveau-nés,Mise en place d'accès vasculaire,Infectiologie,3731
+2019,800013179,8001,6002,Gériatrie,PIE,Séances,Obstétrique,"Effets nocifs, alcool, toxicologie, allergies",Neuro. Chronique,7191
+2019,590780052,5902,6203,Pédiatrie,NON PIE,HC,Médecine,Hépato-Gastro-Entérologie,Non spécifique,9343
+2019,590782439,5905,8001,Néonat.,PIE,HDJ,Peu Invasif,Traumatologie et ablation de matériel de l'appareil locomoteur,Infectiologie,9601
+2019,590782207,5904,5903,Adulte,NON PIE,Séances,Chirurgie,Transplant. d'organes (hors greffes de moelle & cornée),Neuro. Chronique,8845
+2019,620116046,8001,5901,Gériatrie,PIE,HC,Séances,Transfusion,Non spécifique,8991
+2019,800000077,0201,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Cathétérismes vasculaires,Infectiologie,2876
+2019,020000022,0201,6202,Néonat.,PIE,Séances,Obstétrique,ORL Stomato avec Acte classant non opératoire et endoscopies,Neuro. Chronique,2406
+2019,600100572,6002,0201,Adulte,NON PIE,HC,Médecine,"Chirurgies autres de l'appareil locomoteur, amputations",Non spécifique,6201
+2019,590782645,5905,5902,Gériatrie,PIE,HDJ,Peu Invasif,Chirurgie de l'appareil génital masculin,Infectiologie,7139
+2019,590782256,5904,6003,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie Urologique,Neuro. Chronique,4952
+2019,620100677,6202,Imprécis,Néonat.,PIE,HC,Séances,"ORL, Stomato",Non spécifique,6788
+2019,590049565,5905,5904,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie ORL stomato,Infectiologie,1922
+2019,600100184,6003,0202,Gériatrie,PIE,Séances,Obstétrique,Chir. hépato-biliaire et pancréatique,Neuro. Chronique,9564
+2019,590781811,5904,5905,Pédiatrie,NON PIE,HC,Médecine,Chirurgie inter spécialités,Non spécifique,7685
+2019,620026690,6201,6001,Néonat.,PIE,HDJ,Peu Invasif,"Chirurgie du rachis, Neuro-chirurgie",Infectiologie,8984
+2019,590060455,5905,6201,Adulte,NON PIE,Séances,Chirurgie,"Hépato-Gastro-Entérologie, sans acte opératoire, avec anesthésie",Neuro. Chronique,6499
+2019,800000135,8001,6002,Gériatrie,PIE,HC,Séances,Pneumologie,Non spécifique,4314
+2019,590813747,5904,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Chirurgie vasculaire,Infectiologie,9748
+2019,590817839,5905,8001,Néonat.,PIE,Séances,Obstétrique,"Parages de plaies, Greffes de peau, des Tissus S/C",Neuro. Chronique,5370
+2019,800018491,8001,5903,Adulte,NON PIE,HC,Médecine,"Chirurgie de la Thyroide, Parathyroide, du Tractus Thyréoglosse, endocrinologie",Non spécifique,7195
+2019,590811006,5904,5901,Gériatrie,PIE,HDJ,Peu Invasif,Aff. génito-urinaires avec Acte classant non opératoire et endoscopies,Infectiologie,2737
+2019,590034815,5904,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie de la peau,Neuro. Chronique,7052
+2018,590782165,5904,5904,Adulte,NON PIE,HC,Médecine,Douleur et soins palliatifs,Non spécifique,3957
+2018,600018196,6003,0202,Gériatrie,PIE,HDJ,Peu Invasif,Endoscopies digestives et biliaires avec ou sans anesthésie,Infectiologie,9396
+2018,590780284,5905,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie Ophtalmologique et greffe de cornée,Neuro. Chronique,5345
+2018,590781605,5901,6001,Néonat.,PIE,HC,Séances,"Affections et traumatismes de la peau, gelures",Non spécifique,2855
+2018,590783239,5902,6201,Adulte,NON PIE,HDJ,Nouveau-nés,Chimiothérapie pour aff. Non tumorale,Infectiologie,7329
+2018,590797353,5905,6002,Gériatrie,PIE,Séances,Obstétrique,Neurostimulateurs,Neuro. Chronique,3786
+2018,590780193,5905,6203,Pédiatrie,NON PIE,HC,Médecine,Neurologie médicale,Non spécifique,2340
+2018,800000044,8001,8001,Néonat.,PIE,HDJ,Peu Invasif,"Fièvre, Infection, Septicémie, VIH",Infectiologie,2872
+2018,620100057,6203,5903,Adulte,NON PIE,Séances,Chirurgie,Rhumatologie,Neuro. Chronique,3868
+2018,800000028,8001,5901,Gériatrie,PIE,HC,Séances,Dialyse,Non spécifique,6462
+2018,Hors région,Fuites,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Traumatologie avec acte classant non opératoire ou anesthésie,Infectiologie,9049
+2018,620003376,6202,6202,Néonat.,PIE,Séances,Obstétrique,Radiothérapie,Neuro. Chronique,9291
+2018,020000063,0201,0201,Adulte,NON PIE,HC,Médecine,"Mort-nés, décès et transferts précoces de nouveau-nés",Non spécifique,7744
+2018,600100168,6003,5902,Gériatrie,PIE,HDJ,Peu Invasif,"Maladies immunitaires, du Sang, des Organes hématopoïétiques, Tumeurs SID",Infectiologie,4250
+2018,620103440,6201,6003,Pédiatrie,NON PIE,Séances,Chirurgie,"Médecine inter spécialités, Autres symptômes ou motifs médicaux",Neuro. Chronique,5095
+2018,590816310,5902,Imprécis,Néonat.,PIE,HC,Séances,"Autres séj. sans acte, avec anesthésie, en ambulatoire (Aff. myéloP., peau, sein...)",Non spécifique,4147
+2018,600100861,6002,5904,Adulte,NON PIE,HDJ,Nouveau-nés,Chimiothérapie pour tumeur,Infectiologie,7261
+2018,600010862,6003,0202,Gériatrie,PIE,Séances,Obstétrique,Ophtalmologie,Neuro. Chronique,2511
+2018,620101501,6202,5905,Pédiatrie,NON PIE,HC,Médecine,Mise en place d'accès vasculaire,Non spécifique,5591
+2018,590782215,5904,6001,Néonat.,PIE,HDJ,Peu Invasif,"Effets nocifs, alcool, toxicologie, allergies",Infectiologie,3933
+2018,020000253,0201,6201,Adulte,NON PIE,Séances,Chirurgie,Hépato-Gastro-Entérologie,Neuro. Chronique,5846
+2018,590781803,5904,6002,Gériatrie,PIE,HC,Séances,Traumatologie et ablation de matériel de l'appareil locomoteur,Non spécifique,2049
+2018,590780250,5905,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Transplant. d'organes (hors greffes de moelle & cornée),Infectiologie,6543
+2018,590817458,5905,8001,Néonat.,PIE,Séances,Obstétrique,Transfusion,Neuro. Chronique,2836
+2018,590781902,5905,5903,Adulte,NON PIE,HC,Médecine,Cathétérismes vasculaires,Non spécifique,4595
+2018,600100721,6001,5901,Gériatrie,PIE,HDJ,Peu Invasif,ORL Stomato avec Acte classant non opératoire et endoscopies,Infectiologie,5910
+2018,620000026,8001,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,"Chirurgies autres de l'appareil locomoteur, amputations",Neuro. Chronique,6756
+2018,020004404,0202,6202,Néonat.,PIE,HC,Séances,Chirurgie de l'appareil génital masculin,Non spécifique,8483
+2018,800000069,8001,0201,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie Urologique,Infectiologie,7302
+2018,620100685,6202,5902,Gériatrie,PIE,Séances,Obstétrique,"ORL, Stomato",Neuro. Chronique,7315
+2018,620024208,5903,6003,Pédiatrie,NON PIE,HC,Médecine,Chirurgie ORL stomato,Non spécifique,5797
+2018,590782637,5905,Imprécis,Néonat.,PIE,HDJ,Peu Invasif,Chir. hépato-biliaire et pancréatique,Infectiologie,4767
+2018,590813507,5904,5904,Adulte,NON PIE,Séances,Chirurgie,Chirurgie inter spécialités,Neuro. Chronique,2246
+2018,590780383,5905,0202,Gériatrie,PIE,HC,Séances,"Chirurgie du rachis, Neuro-chirurgie",Non spécifique,6122
+2018,590780094,5902,5905,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Hépato-Gastro-Entérologie, sans acte opératoire, avec anesthésie",Infectiologie,2848
+2018,620118513,6201,6001,Néonat.,PIE,Séances,Obstétrique,Pneumologie,Neuro. Chronique,2292
+2018,590785374,5904,6201,Adulte,NON PIE,HC,Médecine,Chirurgie vasculaire,Non spécifique,6895
+2018,590780268,5905,6002,Gériatrie,PIE,HDJ,Peu Invasif,"Parages de plaies, Greffes de peau, des Tissus S/C",Infectiologie,3719
+2018,620100735,6202,6203,Pédiatrie,NON PIE,Séances,Chirurgie,"Chirurgie de la Thyroide, Parathyroide, du Tractus Thyréoglosse, endocrinologie",Neuro. Chronique,6275
+2018,600110175,6002,8001,Néonat.,PIE,HC,Séances,Aff. génito-urinaires avec Acte classant non opératoire et endoscopies,Non spécifique,5808
+2018,590782546,5905,5903,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie de la peau,Infectiologie,6857
+2018,620100099,6203,5901,Gériatrie,PIE,Séances,Obstétrique,Chirurgie Gynécologique,Neuro. Chronique,1422
+2018,020000287,0201,Attractivité,Pédiatrie,NON PIE,HC,Médecine,Dialyse (hors Séances),Non spécifique,3995
+2018,620100651,6202,6202,Néonat.,PIE,HDJ,Peu Invasif,"Diabète, Maladies métaboliques, Endocrinologie (hors complications)",Infectiologie,8792
+2018,590782298,5904,0201,Adulte,NON PIE,Séances,Chirurgie,"Stimulateurs, Défibrillateurs cardiaques",Neuro. Chronique,2220
+2018,600100713,6002,5902,Gériatrie,PIE,HC,Séances,"Aff. médicales des nouveau-nés, prématurés et de la période périnatale",Non spécifique,9448
+2018,590000188,5905,6003,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Commotions cérébrales, Traumatismes crâniens",Infectiologie,4885
+2018,590781571,5901,Imprécis,Néonat.,PIE,Séances,Obstétrique,Appareil génital masculin,Neuro. Chronique,1309
+2018,590008041,5904,5904,Adulte,NON PIE,HC,Médecine,Psychiatrie,Non spécifique,8451
+2018,590781795,5904,0202,Gériatrie,PIE,HDJ,Peu Invasif,"Chir. majeure de l'app. Locomoteur:  hanche, fémur, genou, épaule",Infectiologie,9214
+2018,800009920,8001,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Affections Cardio-vasculaires,Neuro. Chronique,1388
+2018,590006896,5904,6001,Néonat.,PIE,HC,Séances,Accouchements par voie basse,Non spécifique,3912
+2018,800002503,8001,6201,Adulte,NON PIE,HDJ,Nouveau-nés,"Explorations nocturnes, séjours de moins de 2 jours",Infectiologie,8941
+2018,800000093,0201,6002,Gériatrie,PIE,Séances,Obstétrique,"Arthroscopies, Biopsies ostéo-articulaires",Neuro. Chronique,5502
+2018,620101360,5903,6203,Pédiatrie,NON PIE,HC,Médecine,IVG,Non spécifique,9883
+2018,590782553,5905,8001,Néonat.,PIE,HDJ,Peu Invasif,Chirurgie du sein,Infectiologie,9468
+2018,620025346,6202,5903,Adulte,NON PIE,Séances,Chirurgie,Césariennes,Neuro. Chronique,7842
+2018,590781415,5903,5901,Gériatrie,PIE,HC,Séances,"Gynécologie, Sénologie (hors Obstétrique)",Non spécifique,8096
+2018,620006049,5903,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Chir. Digestive majeure : oesophage, estomac, grêle, côlon, rectum",Infectiologie,6853
+2018,800000085,8001,6202,Néonat.,PIE,Séances,Obstétrique,"Suivi thérap. d'affections connues, Allergologie, Rééducation, Convalescence",Neuro. Chronique,5189
+2018,590782652,5905,0201,Adulte,NON PIE,HC,Médecine,"Chir. Viscérale autre : rate, grêle, colon, proctologie, hernies",Non spécifique,6387
+2018,600100754,6001,5902,Gériatrie,PIE,HDJ,Peu Invasif,Uro-Néphrologie médicale (hors Séances),Infectiologie,1042
+2018,590790655,5905,6003,Pédiatrie,NON PIE,Séances,Chirurgie,"Endoscopies bronchiques, avec ou sans anesthésie",Neuro. Chronique,9132
+2018,620103432,8001,Imprécis,Néonat.,PIE,HC,Séances,"Chir. majeure sur le thorax, l'app. respiratoire, interventions sous thoracoscopie",Non spécifique,7619
+2018,020000261,0202,5904,Adulte,NON PIE,HDJ,Nouveau-nés,"Chir. pour Aff. des Org. Hématopoiétiques, Lymphomes, Leucémies, Tumeurs SID",Infectiologie,7395
+2018,620100750,6202,0202,Gériatrie,PIE,Séances,Obstétrique,"Aff. Cardio-vasculaire avec Acte classant non opératoire, ou anesthésie",Neuro. Chronique,9345
+2018,600100648,6002,5905,Pédiatrie,NON PIE,HC,Médecine,Obstétrique autre,Non spécifique,1563
+2018,600101984,6003,6001,Néonat.,PIE,HDJ,Peu Invasif,Traumatismes multiples graves,Infectiologie,3846
+2018,590782421,5905,6201,Adulte,NON PIE,Séances,Chirurgie,Aphérèse,Neuro. Chronique,9977
+2018,590781621,5901,6002,Gériatrie,PIE,HC,Séances,Chimiothérapie (hors séances),Non spécifique,8575
+2018,020000360,0202,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Chirurgie esthétique et de confort,Infectiologie,8451
+2018,020000071,0201,8001,Néonat.,PIE,Séances,Obstétrique,"Brûlures sans acte opératoire, avec anesthésie, en ambulatoire",Neuro. Chronique,5581
+2018,590781662,5904,5903,Adulte,NON PIE,HC,Médecine,"Chir. cardio-thoracique (hors transplant. d'organe), Pontages aorto-coronariens",Non spécifique,3908
+2018,620101337,6201,5901,Gériatrie,PIE,HDJ,Peu Invasif,"Chirurgie des nouveau-nés, prématurés et de la période périnatale",Infectiologie,3739
+2018,590780227,5905,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie pour brûlures,Neuro. Chronique,9573
+2018,590780342,5905,6202,Néonat.,PIE,HC,Séances,Radiothérapie (hors séances),Non spécifique,7308
+2018,590813176,5901,0201,Adulte,NON PIE,HDJ,Nouveau-nés,"Neurologie médicale avec Acte classant non opératoire, ou anesthésie",Infectiologie,7728
+2018,590052056,5901,5902,Gériatrie,PIE,Séances,Obstétrique,"Oxygénothérapie hyperbare, en séances",Neuro. Chronique,9166
+2018,590813382,5903,6003,Pédiatrie,NON PIE,HC,Médecine,Brûlures,Non spécifique,1417
+2018,800015729,8001,Imprécis,Néonat.,PIE,HDJ,Peu Invasif,"Traumatismes, allergies et empoisonnements sans acte opératoire, avec anesthésie, en ambulatoire",Infectiologie,4741
+2018,600018188,6003,5904,Adulte,NON PIE,Séances,Chirurgie,"Douleur chroniques, avec bloc ou infiltration, en ambulatoire",Neuro. Chronique,2166
+2018,800000051,8001,0202,Gériatrie,PIE,HC,Séances,"Greffe de moelle, Auto et Allogreffes de cellules souches",Non spécifique,2780
+2018,020004495,0201,5905,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Douleur et soins palliatifs,Infectiologie,2443
+2018,620101311,6201,6001,Néonat.,PIE,Séances,Obstétrique,Endoscopies digestives et biliaires avec ou sans anesthésie,Neuro. Chronique,8058
+2018,620100487,8001,6201,Adulte,NON PIE,HC,Médecine,Chirurgie Ophtalmologique et greffe de cornée,Non spécifique,1080
+2018,590781951,5905,6002,Gériatrie,PIE,HDJ,Peu Invasif,"Affections et traumatismes de la peau, gelures",Infectiologie,2107
+2018,800009466,8001,6203,Pédiatrie,NON PIE,Séances,Chirurgie,Chimiothérapie pour aff. Non tumorale,Neuro. Chronique,3218
+2018,590788964,5904,8001,Néonat.,PIE,HC,Séances,Neurostimulateurs,Non spécifique,1323
+2018,590001749,5903,5903,Adulte,NON PIE,HDJ,Nouveau-nés,Neurologie médicale,Infectiologie,5430
+2018,020000055,0201,5901,Gériatrie,PIE,Séances,Obstétrique,"Fièvre, Infection, Septicémie, VIH",Neuro. Chronique,2784
+2018,590815056,5903,Attractivité,Pédiatrie,NON PIE,HC,Médecine,Rhumatologie,Non spécifique,3770
+2018,620003350,6202,6202,Néonat.,PIE,HDJ,Peu Invasif,Dialyse,Infectiologie,5103
+2018,020010047,0201,0201,Adulte,NON PIE,Séances,Chirurgie,Traumatologie avec acte classant non opératoire ou anesthésie,Neuro. Chronique,9658
+2018,620105940,6203,5902,Gériatrie,PIE,HC,Séances,Radiothérapie,Non spécifique,3984
+2018,600013999,6003,6003,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Mort-nés, décès et transferts précoces de nouveau-nés",Infectiologie,4498
+2018,590781670,5904,Imprécis,Néonat.,PIE,Séances,Obstétrique,"Maladies immunitaires, du Sang, des Organes hématopoïétiques, Tumeurs SID",Neuro. Chronique,6888
+2018,800000036,8001,5904,Adulte,NON PIE,HC,Médecine,"Médecine inter spécialités, Autres symptômes ou motifs médicaux",Non spécifique,1530
+2018,020000048,0201,0202,Gériatrie,PIE,HDJ,Peu Invasif,"Autres séj. sans acte, avec anesthésie, en ambulatoire (Aff. myéloP., peau, sein...)",Infectiologie,2028
+2018,590806360,5905,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Chimiothérapie pour tumeur,Neuro. Chronique,9040
+2018,590780060,5902,6001,Néonat.,PIE,HC,Séances,Ophtalmologie,Non spécifique,9188
+2018,590784484,5904,6201,Adulte,NON PIE,HDJ,Nouveau-nés,Mise en place d'accès vasculaire,Infectiologie,9524
+2018,800013179,8001,6002,Gériatrie,PIE,Séances,Obstétrique,"Effets nocifs, alcool, toxicologie, allergies",Neuro. Chronique,2730
+2018,590780052,5902,6203,Pédiatrie,NON PIE,HC,Médecine,Hépato-Gastro-Entérologie,Non spécifique,1245
+2018,590782439,5905,8001,Néonat.,PIE,HDJ,Peu Invasif,Traumatologie et ablation de matériel de l'appareil locomoteur,Infectiologie,2620
+2018,590782207,5904,5903,Adulte,NON PIE,Séances,Chirurgie,Transplant. d'organes (hors greffes de moelle & cornée),Neuro. Chronique,8494
+2018,620116046,8001,5901,Gériatrie,PIE,HC,Séances,Transfusion,Non spécifique,5260
+2018,800000077,0201,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Cathétérismes vasculaires,Infectiologie,2696
+2018,020000022,0201,6202,Néonat.,PIE,Séances,Obstétrique,ORL Stomato avec Acte classant non opératoire et endoscopies,Neuro. Chronique,9889
+2018,600100572,6002,0201,Adulte,NON PIE,HC,Médecine,"Chirurgies autres de l'appareil locomoteur, amputations",Non spécifique,8214
+2018,590782645,5905,5902,Gériatrie,PIE,HDJ,Peu Invasif,Chirurgie de l'appareil génital masculin,Infectiologie,7751
+2018,590782256,5904,6003,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie Urologique,Neuro. Chronique,2797
+2018,620100677,6202,Imprécis,Néonat.,PIE,HC,Séances,"ORL, Stomato",Non spécifique,3445
+2018,590049565,5905,5904,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie ORL stomato,Infectiologie,1171
+2018,600100184,6003,0202,Gériatrie,PIE,Séances,Obstétrique,Chir. hépato-biliaire et pancréatique,Neuro. Chronique,2823
+2018,590781811,5904,5905,Pédiatrie,NON PIE,HC,Médecine,Chirurgie inter spécialités,Non spécifique,2602
+2018,620026690,6201,6001,Néonat.,PIE,HDJ,Peu Invasif,"Chirurgie du rachis, Neuro-chirurgie",Infectiologie,1642
+2018,590060455,5905,6201,Adulte,NON PIE,Séances,Chirurgie,"Hépato-Gastro-Entérologie, sans acte opératoire, avec anesthésie",Neuro. Chronique,1057
+2018,800000135,8001,6002,Gériatrie,PIE,HC,Séances,Pneumologie,Non spécifique,7185
+2018,590813747,5904,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Chirurgie vasculaire,Infectiologie,3103
+2018,590817839,5905,8001,Néonat.,PIE,Séances,Obstétrique,"Parages de plaies, Greffes de peau, des Tissus S/C",Neuro. Chronique,2551
+2018,800018491,8001,5903,Adulte,NON PIE,HC,Médecine,"Chirurgie de la Thyroide, Parathyroide, du Tractus Thyréoglosse, endocrinologie",Non spécifique,3559
+2018,590811006,5904,5901,Gériatrie,PIE,HDJ,Peu Invasif,Aff. génito-urinaires avec Acte classant non opératoire et endoscopies,Infectiologie,5967
+2018,590034815,5904,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie de la peau,Neuro. Chronique,1691
+2017,590782165,5904,5904,Adulte,NON PIE,HC,Médecine,Douleur et soins palliatifs,Non spécifique,4264
+2017,600018196,6003,0202,Gériatrie,PIE,HDJ,Peu Invasif,Endoscopies digestives et biliaires avec ou sans anesthésie,Infectiologie,6340
+2017,590780284,5905,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie Ophtalmologique et greffe de cornée,Neuro. Chronique,3656
+2017,590781605,5901,6001,Néonat.,PIE,HC,Séances,"Affections et traumatismes de la peau, gelures",Non spécifique,7566
+2017,590783239,5902,6201,Adulte,NON PIE,HDJ,Nouveau-nés,Chimiothérapie pour aff. Non tumorale,Infectiologie,1239
+2017,590797353,5905,6002,Gériatrie,PIE,Séances,Obstétrique,Neurostimulateurs,Neuro. Chronique,2061
+2017,590780193,5905,6203,Pédiatrie,NON PIE,HC,Médecine,Neurologie médicale,Non spécifique,8489
+2017,800000044,8001,8001,Néonat.,PIE,HDJ,Peu Invasif,"Fièvre, Infection, Septicémie, VIH",Infectiologie,1499
+2017,620100057,6203,5903,Adulte,NON PIE,Séances,Chirurgie,Rhumatologie,Neuro. Chronique,1827
+2017,800000028,8001,5901,Gériatrie,PIE,HC,Séances,Dialyse,Non spécifique,3363
+2017,Hors région,Fuites,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Traumatologie avec acte classant non opératoire ou anesthésie,Infectiologie,8247
+2017,620003376,6202,6202,Néonat.,PIE,Séances,Obstétrique,Radiothérapie,Neuro. Chronique,3618
+2017,020000063,0201,0201,Adulte,NON PIE,HC,Médecine,"Mort-nés, décès et transferts précoces de nouveau-nés",Non spécifique,8570
+2017,600100168,6003,5902,Gériatrie,PIE,HDJ,Peu Invasif,"Maladies immunitaires, du Sang, des Organes hématopoïétiques, Tumeurs SID",Infectiologie,4819
+2017,620103440,6201,6003,Pédiatrie,NON PIE,Séances,Chirurgie,"Médecine inter spécialités, Autres symptômes ou motifs médicaux",Neuro. Chronique,3481
+2017,590816310,5902,Imprécis,Néonat.,PIE,HC,Séances,"Autres séj. sans acte, avec anesthésie, en ambulatoire (Aff. myéloP., peau, sein...)",Non spécifique,8363
+2017,600100861,6002,5904,Adulte,NON PIE,HDJ,Nouveau-nés,Chimiothérapie pour tumeur,Infectiologie,5555
+2017,600010862,6003,0202,Gériatrie,PIE,Séances,Obstétrique,Ophtalmologie,Neuro. Chronique,7666
+2017,620101501,6202,5905,Pédiatrie,NON PIE,HC,Médecine,Mise en place d'accès vasculaire,Non spécifique,9856
+2017,590782215,5904,6001,Néonat.,PIE,HDJ,Peu Invasif,"Effets nocifs, alcool, toxicologie, allergies",Infectiologie,3658
+2017,020000253,0201,6201,Adulte,NON PIE,Séances,Chirurgie,Hépato-Gastro-Entérologie,Neuro. Chronique,8942
+2017,590781803,5904,6002,Gériatrie,PIE,HC,Séances,Traumatologie et ablation de matériel de l'appareil locomoteur,Non spécifique,7243
+2017,590780250,5905,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Transplant. d'organes (hors greffes de moelle & cornée),Infectiologie,6455
+2017,590817458,5905,8001,Néonat.,PIE,Séances,Obstétrique,Transfusion,Neuro. Chronique,5603
+2017,590781902,5905,5903,Adulte,NON PIE,HC,Médecine,Cathétérismes vasculaires,Non spécifique,6778
+2017,600100721,6001,5901,Gériatrie,PIE,HDJ,Peu Invasif,ORL Stomato avec Acte classant non opératoire et endoscopies,Infectiologie,5209
+2017,620000026,8001,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,"Chirurgies autres de l'appareil locomoteur, amputations",Neuro. Chronique,1785
+2017,020004404,0202,6202,Néonat.,PIE,HC,Séances,Chirurgie de l'appareil génital masculin,Non spécifique,5067
+2017,800000069,8001,0201,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie Urologique,Infectiologie,6860
+2017,620100685,6202,5902,Gériatrie,PIE,Séances,Obstétrique,"ORL, Stomato",Neuro. Chronique,7741
+2017,620024208,5903,6003,Pédiatrie,NON PIE,HC,Médecine,Chirurgie ORL stomato,Non spécifique,1378
+2017,590782637,5905,Imprécis,Néonat.,PIE,HDJ,Peu Invasif,Chir. hépato-biliaire et pancréatique,Infectiologie,6995
+2017,590813507,5904,5904,Adulte,NON PIE,Séances,Chirurgie,Chirurgie inter spécialités,Neuro. Chronique,2994
+2017,590780383,5905,0202,Gériatrie,PIE,HC,Séances,"Chirurgie du rachis, Neuro-chirurgie",Non spécifique,5644
+2017,590780094,5902,5905,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Hépato-Gastro-Entérologie, sans acte opératoire, avec anesthésie",Infectiologie,4972
+2017,620118513,6201,6001,Néonat.,PIE,Séances,Obstétrique,Pneumologie,Neuro. Chronique,2153
+2017,590785374,5904,6201,Adulte,NON PIE,HC,Médecine,Chirurgie vasculaire,Non spécifique,3849
+2017,590780268,5905,6002,Gériatrie,PIE,HDJ,Peu Invasif,"Parages de plaies, Greffes de peau, des Tissus S/C",Infectiologie,7648
+2017,620100735,6202,6203,Pédiatrie,NON PIE,Séances,Chirurgie,"Chirurgie de la Thyroide, Parathyroide, du Tractus Thyréoglosse, endocrinologie",Neuro. Chronique,9355
+2017,600110175,6002,8001,Néonat.,PIE,HC,Séances,Aff. génito-urinaires avec Acte classant non opératoire et endoscopies,Non spécifique,9507
+2017,590782546,5905,5903,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie de la peau,Infectiologie,1621
+2017,620100099,6203,5901,Gériatrie,PIE,Séances,Obstétrique,Chirurgie Gynécologique,Neuro. Chronique,8236
+2017,020000287,0201,Attractivité,Pédiatrie,NON PIE,HC,Médecine,Dialyse (hors Séances),Non spécifique,4117
+2017,620100651,6202,6202,Néonat.,PIE,HDJ,Peu Invasif,"Diabète, Maladies métaboliques, Endocrinologie (hors complications)",Infectiologie,9571
+2017,590782298,5904,0201,Adulte,NON PIE,Séances,Chirurgie,"Stimulateurs, Défibrillateurs cardiaques",Neuro. Chronique,2376
+2017,600100713,6002,5902,Gériatrie,PIE,HC,Séances,"Aff. médicales des nouveau-nés, prématurés et de la période périnatale",Non spécifique,4802
+2017,590000188,5905,6003,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Commotions cérébrales, Traumatismes crâniens",Infectiologie,6361
+2017,590781571,5901,Imprécis,Néonat.,PIE,Séances,Obstétrique,Appareil génital masculin,Neuro. Chronique,9244
+2017,590008041,5904,5904,Adulte,NON PIE,HC,Médecine,Psychiatrie,Non spécifique,2971
+2017,590781795,5904,0202,Gériatrie,PIE,HDJ,Peu Invasif,"Chir. majeure de l'app. Locomoteur:  hanche, fémur, genou, épaule",Infectiologie,3395
+2017,800009920,8001,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Affections Cardio-vasculaires,Neuro. Chronique,6715
+2017,590006896,5904,6001,Néonat.,PIE,HC,Séances,Accouchements par voie basse,Non spécifique,5876
+2017,800002503,8001,6201,Adulte,NON PIE,HDJ,Nouveau-nés,"Explorations nocturnes, séjours de moins de 2 jours",Infectiologie,6917
+2017,800000093,0201,6002,Gériatrie,PIE,Séances,Obstétrique,"Arthroscopies, Biopsies ostéo-articulaires",Neuro. Chronique,8814
+2017,620101360,5903,6203,Pédiatrie,NON PIE,HC,Médecine,IVG,Non spécifique,9623
+2017,590782553,5905,8001,Néonat.,PIE,HDJ,Peu Invasif,Chirurgie du sein,Infectiologie,6826
+2017,620025346,6202,5903,Adulte,NON PIE,Séances,Chirurgie,Césariennes,Neuro. Chronique,3078
+2017,590781415,5903,5901,Gériatrie,PIE,HC,Séances,"Gynécologie, Sénologie (hors Obstétrique)",Non spécifique,3183
+2017,620006049,5903,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Chir. Digestive majeure : oesophage, estomac, grêle, côlon, rectum",Infectiologie,9781
+2017,800000085,8001,6202,Néonat.,PIE,Séances,Obstétrique,"Suivi thérap. d'affections connues, Allergologie, Rééducation, Convalescence",Neuro. Chronique,4953
+2017,590782652,5905,0201,Adulte,NON PIE,HC,Médecine,"Chir. Viscérale autre : rate, grêle, colon, proctologie, hernies",Non spécifique,1163
+2017,600100754,6001,5902,Gériatrie,PIE,HDJ,Peu Invasif,Uro-Néphrologie médicale (hors Séances),Infectiologie,6650
+2017,590790655,5905,6003,Pédiatrie,NON PIE,Séances,Chirurgie,"Endoscopies bronchiques, avec ou sans anesthésie",Neuro. Chronique,9575
+2017,620103432,8001,Imprécis,Néonat.,PIE,HC,Séances,"Chir. majeure sur le thorax, l'app. respiratoire, interventions sous thoracoscopie",Non spécifique,5737
+2017,020000261,0202,5904,Adulte,NON PIE,HDJ,Nouveau-nés,"Chir. pour Aff. des Org. Hématopoiétiques, Lymphomes, Leucémies, Tumeurs SID",Infectiologie,7500
+2017,620100750,6202,0202,Gériatrie,PIE,Séances,Obstétrique,"Aff. Cardio-vasculaire avec Acte classant non opératoire, ou anesthésie",Neuro. Chronique,4570
+2017,600100648,6002,5905,Pédiatrie,NON PIE,HC,Médecine,Obstétrique autre,Non spécifique,8074
+2017,600101984,6003,6001,Néonat.,PIE,HDJ,Peu Invasif,Traumatismes multiples graves,Infectiologie,5644
+2017,590782421,5905,6201,Adulte,NON PIE,Séances,Chirurgie,Aphérèse,Neuro. Chronique,6870
+2017,590781621,5901,6002,Gériatrie,PIE,HC,Séances,Chimiothérapie (hors séances),Non spécifique,6265
+2017,020000360,0202,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Chirurgie esthétique et de confort,Infectiologie,2510
+2017,020000071,0201,8001,Néonat.,PIE,Séances,Obstétrique,"Brûlures sans acte opératoire, avec anesthésie, en ambulatoire",Neuro. Chronique,4378
+2017,590781662,5904,5903,Adulte,NON PIE,HC,Médecine,"Chir. cardio-thoracique (hors transplant. d'organe), Pontages aorto-coronariens",Non spécifique,1733
+2017,620101337,6201,5901,Gériatrie,PIE,HDJ,Peu Invasif,"Chirurgie des nouveau-nés, prématurés et de la période périnatale",Infectiologie,1809
+2017,590780227,5905,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie pour brûlures,Neuro. Chronique,6758
+2017,590780342,5905,6202,Néonat.,PIE,HC,Séances,Radiothérapie (hors séances),Non spécifique,2254
+2017,590813176,5901,0201,Adulte,NON PIE,HDJ,Nouveau-nés,"Neurologie médicale avec Acte classant non opératoire, ou anesthésie",Infectiologie,6893
+2017,590052056,5901,5902,Gériatrie,PIE,Séances,Obstétrique,"Oxygénothérapie hyperbare, en séances",Neuro. Chronique,8932
+2017,590813382,5903,6003,Pédiatrie,NON PIE,HC,Médecine,Brûlures,Non spécifique,3770
+2017,800015729,8001,Imprécis,Néonat.,PIE,HDJ,Peu Invasif,"Traumatismes, allergies et empoisonnements sans acte opératoire, avec anesthésie, en ambulatoire",Infectiologie,6250
+2017,600018188,6003,5904,Adulte,NON PIE,Séances,Chirurgie,"Douleur chroniques, avec bloc ou infiltration, en ambulatoire",Neuro. Chronique,7955
+2017,800000051,8001,0202,Gériatrie,PIE,HC,Séances,"Greffe de moelle, Auto et Allogreffes de cellules souches",Non spécifique,8287
+2017,020004495,0201,5905,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Douleur et soins palliatifs,Infectiologie,9721
+2017,620101311,6201,6001,Néonat.,PIE,Séances,Obstétrique,Endoscopies digestives et biliaires avec ou sans anesthésie,Neuro. Chronique,3535
+2017,620100487,8001,6201,Adulte,NON PIE,HC,Médecine,Chirurgie Ophtalmologique et greffe de cornée,Non spécifique,1076
+2017,590781951,5905,6002,Gériatrie,PIE,HDJ,Peu Invasif,"Affections et traumatismes de la peau, gelures",Infectiologie,2817
+2017,800009466,8001,6203,Pédiatrie,NON PIE,Séances,Chirurgie,Chimiothérapie pour aff. Non tumorale,Neuro. Chronique,8740
+2017,590788964,5904,8001,Néonat.,PIE,HC,Séances,Neurostimulateurs,Non spécifique,3401
+2017,590001749,5903,5903,Adulte,NON PIE,HDJ,Nouveau-nés,Neurologie médicale,Infectiologie,4260
+2017,020000055,0201,5901,Gériatrie,PIE,Séances,Obstétrique,"Fièvre, Infection, Septicémie, VIH",Neuro. Chronique,2681
+2017,590815056,5903,Attractivité,Pédiatrie,NON PIE,HC,Médecine,Rhumatologie,Non spécifique,7013
+2017,620003350,6202,6202,Néonat.,PIE,HDJ,Peu Invasif,Dialyse,Infectiologie,3942
+2017,020010047,0201,0201,Adulte,NON PIE,Séances,Chirurgie,Traumatologie avec acte classant non opératoire ou anesthésie,Neuro. Chronique,7466
+2017,620105940,6203,5902,Gériatrie,PIE,HC,Séances,Radiothérapie,Non spécifique,7644
+2017,600013999,6003,6003,Pédiatrie,NON PIE,HDJ,Nouveau-nés,"Mort-nés, décès et transferts précoces de nouveau-nés",Infectiologie,3925
+2017,590781670,5904,Imprécis,Néonat.,PIE,Séances,Obstétrique,"Maladies immunitaires, du Sang, des Organes hématopoïétiques, Tumeurs SID",Neuro. Chronique,9193
+2017,800000036,8001,5904,Adulte,NON PIE,HC,Médecine,"Médecine inter spécialités, Autres symptômes ou motifs médicaux",Non spécifique,6615
+2017,020000048,0201,0202,Gériatrie,PIE,HDJ,Peu Invasif,"Autres séj. sans acte, avec anesthésie, en ambulatoire (Aff. myéloP., peau, sein...)",Infectiologie,4504
+2017,590806360,5905,5905,Pédiatrie,NON PIE,Séances,Chirurgie,Chimiothérapie pour tumeur,Neuro. Chronique,6388
+2017,590780060,5902,6001,Néonat.,PIE,HC,Séances,Ophtalmologie,Non spécifique,2932
+2017,590784484,5904,6201,Adulte,NON PIE,HDJ,Nouveau-nés,Mise en place d'accès vasculaire,Infectiologie,9406
+2017,800013179,8001,6002,Gériatrie,PIE,Séances,Obstétrique,"Effets nocifs, alcool, toxicologie, allergies",Neuro. Chronique,8173
+2017,590780052,5902,6203,Pédiatrie,NON PIE,HC,Médecine,Hépato-Gastro-Entérologie,Non spécifique,3263
+2017,590782439,5905,8001,Néonat.,PIE,HDJ,Peu Invasif,Traumatologie et ablation de matériel de l'appareil locomoteur,Infectiologie,2080
+2017,590782207,5904,5903,Adulte,NON PIE,Séances,Chirurgie,Transplant. d'organes (hors greffes de moelle & cornée),Neuro. Chronique,9030
+2017,620116046,8001,5901,Gériatrie,PIE,HC,Séances,Transfusion,Non spécifique,6401
+2017,800000077,0201,Attractivité,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Cathétérismes vasculaires,Infectiologie,7823
+2017,020000022,0201,6202,Néonat.,PIE,Séances,Obstétrique,ORL Stomato avec Acte classant non opératoire et endoscopies,Neuro. Chronique,9230
+2017,600100572,6002,0201,Adulte,NON PIE,HC,Médecine,"Chirurgies autres de l'appareil locomoteur, amputations",Non spécifique,3912
+2017,590782645,5905,5902,Gériatrie,PIE,HDJ,Peu Invasif,Chirurgie de l'appareil génital masculin,Infectiologie,3017
+2017,590782256,5904,6003,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie Urologique,Neuro. Chronique,1092
+2017,620100677,6202,Imprécis,Néonat.,PIE,HC,Séances,"ORL, Stomato",Non spécifique,4370
+2017,590049565,5905,5904,Adulte,NON PIE,HDJ,Nouveau-nés,Chirurgie ORL stomato,Infectiologie,2615
+2017,600100184,6003,0202,Gériatrie,PIE,Séances,Obstétrique,Chir. hépato-biliaire et pancréatique,Neuro. Chronique,1602
+2017,590781811,5904,5905,Pédiatrie,NON PIE,HC,Médecine,Chirurgie inter spécialités,Non spécifique,7677
+2017,620026690,6201,6001,Néonat.,PIE,HDJ,Peu Invasif,"Chirurgie du rachis, Neuro-chirurgie",Infectiologie,4351
+2017,590060455,5905,6201,Adulte,NON PIE,Séances,Chirurgie,"Hépato-Gastro-Entérologie, sans acte opératoire, avec anesthésie",Neuro. Chronique,4564
+2017,800000135,8001,6002,Gériatrie,PIE,HC,Séances,Pneumologie,Non spécifique,4130
+2017,590813747,5904,6203,Pédiatrie,NON PIE,HDJ,Nouveau-nés,Chirurgie vasculaire,Infectiologie,1065
+2017,590817839,5905,8001,Néonat.,PIE,Séances,Obstétrique,"Parages de plaies, Greffes de peau, des Tissus S/C",Neuro. Chronique,6485
+2017,800018491,8001,5903,Adulte,NON PIE,HC,Médecine,"Chirurgie de la Thyroide, Parathyroide, du Tractus Thyréoglosse, endocrinologie",Non spécifique,6064
+2017,590811006,5904,5901,Gériatrie,PIE,HDJ,Peu Invasif,Aff. génito-urinaires avec Acte classant non opératoire et endoscopies,Infectiologie,4959
+2017,590034815,5904,Attractivité,Pédiatrie,NON PIE,Séances,Chirurgie,Chirurgie de la peau,Neuro. Chronique,7387
